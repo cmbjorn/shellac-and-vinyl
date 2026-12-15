@@ -531,11 +531,15 @@
         restored together. Where the walls are in opposite phase (a vertical cut) the copy is made from the difference, and
         where one wall is far under the other it is left out; the recording's row says which. Right-click it,
         <strong>Groove Walls</strong>, to choose Both, Left, Right or Vertical yourself, and it is restored again.</td></tr>
-      <tr><td>Setup</td><td>First in the settings: <strong>Standard</strong>, <strong>LP</strong> (for records played on
-        a turntable) or <strong>Archive Flat</strong> (restored and nothing more) give the settings their values in one
-        press (Leveled copies stay as you have them; Archive Flat turns them off), and the choice says
-        <strong>Custom</strong> when you have changed one yourself. <strong>Save as Setup…</strong> keeps your own
-        settings under a name, listed under the three. Recordings already restored keep their copies. On the Mac for now.</td></tr>
+      <tr><td>Correct if detected</td><td>Five switches for what may be corrected where it is found: clicks and
+        crackle, hum and buzz, drift and wow, speed and pitch, and the groove's walls. Clicks, speed and walls are on
+        from the start; hum and drift and wow are off, and a restored recording's row suggests them where they are
+        found. Under a recording you listen to, the same switches apply to that recording alone, and it is restored
+        again. On the Mac for now.</td></tr>
+      <tr><td>Profile</td><td><strong>Save as Profile…</strong> keeps your settings under a name of your own, to choose
+        again later. <strong>Default</strong> gives every setting the value the app starts with, and the pop-up says
+        <strong>Custom</strong> when you have changed one yourself. Recordings already restored keep their copies. On the
+        Mac for now.</td></tr>
       <tr><td>Leveled copies</td><td>Off from the start. On: each restored recording also gets a second copy in the
         Leveled folder, at an even, comfortable level. It takes twice the disk space and a little
         longer. The restored copy is written either way, and is never leveled.</td></tr>
@@ -566,8 +570,8 @@
       desktop's menu. <code>./shellac-and-vinyl</code> in the same folder starts it without installing.
       <code>uninstall.sh</code>, in <code>~/.local/opt/shellac-and-vinyl</code>, removes it again; your list and
       settings stay in <code>~/.local/share/Shellac &amp; Vinyl/</code> until you delete that folder.</p></div>
-    <div class="card"><h3>What is different from the Mac</h3><p>It reads WAV, FLAC and MP3, and writes FLAC, or MP3 for an MP3. Three settings are the Mac's
-      alone for now: Setup, File type with Sample rate, and the Settings… for leveled copies. Writing MP3 copies needs
+    <div class="card"><h3>What is different from the Mac</h3><p>It reads WAV, FLAC and MP3, and writes FLAC, or MP3 for an MP3. Three things are the Mac's
+      alone for now: Setup, File type with Sample rate, and Split into Tracks. Writing MP3 copies needs
       LAME on your system (<code>libmp3lame0</code> on Debian and Ubuntu); hearing before and after needs PulseAudio
       or PipeWire, which a desktop has. The Model denoise needs about 4 GB of memory free for a recording (about
       7 GB on Intel and AMD processors); with less, the recording is restored with Classic and its row says so.</p></div>
