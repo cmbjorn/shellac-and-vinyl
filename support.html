@@ -405,8 +405,10 @@
   <p class="kicker">Getting started</p>
   <h2>Three steps, then leave it to run</h2>
   <p class="intro">You need your recordings as files on your computer. Shellac &amp; Vinyl does not record from a turntable, and it
-    asks for no permissions when you open it. Transferred flat, or through a phono stage? Curve and Transfers, under
-    <a href="#settings">the list's settings</a>, put the record's playback curve on the restored copy.</p>
+    asks for no permissions when you open it. Recorded flat, or through a phono stage? Recorded through and Playback curve,
+    under <a href="#settings">the list's settings</a>, put the record's playback curve on the restored copy. A whole LP
+    side can be added as one file: on the Mac the app finds the gaps between its tracks, and Split into Tracks… on its
+    row restores each track on its own.</p>
   <div class="grid g3 steps3">
     <div class="card"><h3>Choose the output folder</h3><p>Press the folder button at the top of the window and choose
       where the restored copies should go. Do this before you press Start.</p></div>
@@ -423,7 +425,7 @@
   </figure>
   <div class="note" style="margin-top:32px">
     <p><strong>Where the copies are.</strong> Each restored recording is written into your output folder as
-      “name (restored)”, an .m4a file on the Mac (or the File type you chose) and a .flac or .mp3 file on Linux. The silence or empty groove before
+      “name (restored)”, an .m4a file on the Mac (or the type you chose under Save copies as) and a .flac or .mp3 file on Linux. The silence or empty groove before
       and after the music is trimmed automatically, to half a second unless you change <strong>Silence kept at the
       ends</strong>. With Leveled copies on, the leveled copies, at an even level, are in a folder called <strong>Leveled</strong> beside them. Your originals are where they were, unchanged.</p>
   </div>
@@ -497,49 +499,61 @@
       <tr><td>Silence kept at the ends</td><td>The silence or empty groove before and after the music is trimmed automatically.
         This sets how much each copy keeps: half a second unless you change it, from None to 5 seconds, or All for the recording's whole length. The music
         itself is never cut.</td></tr>
-      <tr><td>File type</td><td>The kind of file the copies are written as. <strong>ALAC</strong> (Apple Lossless, .m4a),
+      <tr><td>Save copies as</td><td>The kind of file the copies are written as. <strong>ALAC</strong> (Apple Lossless, .m4a),
         the default, and <strong>FLAC</strong> keep every detail and the original's tags; <strong>WAV</strong> and
         <strong>AIFF</strong> do too, uncompressed; <strong>MP3</strong> is far smaller, for listening copies more than for
         keeping. <strong>Sample rate</strong>, in the same menu, keeps each original's rate (As the Original) or writes
         them all at one, from 44.1 to 192&nbsp;kHz. On Linux the copies are FLAC or MP3.</td></tr>
-      <tr><td>Denoise</td><td>How the surface noise is reduced. <strong>Auto</strong> chooses the better of two ways
-        for each recording, so you do not need to listen to decide. <strong>Classic</strong> or <strong>Model</strong>
-        uses that one for every recording; right-click a recording to give it its own.</td></tr>
-      <tr><td>Curve</td><td>The playback curve an old record was cut for. <strong>As Transferred</strong>, the default,
+      <tr><td>Settings</td><td>Sets every setting at once. <strong>Recommended</strong>, where a new list starts, has the
+        values recommended for most records; <strong>Leave as transferred</strong> takes nothing out and corrects nothing,
+        and only trims the ends. <strong>Save These Settings…</strong> keeps yours under a name of your own, to choose
+        again later; the pop-up says <strong>Custom</strong> when you have changed one yourself. No setting changes the
+        transfer's facts below. Recordings already restored keep their copies. On the Mac for now.</td></tr>
+      <tr><td>Recorded through</td><td>Whether your records were recorded through a phono stage or a USB turntable, as
+        most are, or flat, without one. The app asks it the first time it starts (on the Mac for now); it decides how a
+        playback curve is put on.</td></tr>
+      <tr><td>Mono record transferred in stereo</td><td><strong>Auto</strong> restores the two walls of a mono record's
+        groove together. Where the walls are in opposite phase (a vertical cut) the copy is made from the difference,
+        and where one wall is far under the other it is left out; the recording's row says which, and a stereo
+        recording stays in stereo. <strong>Make mono</strong> restores both walls as one for every recording;
+        <strong>Keep as stereo</strong> keeps both channels as they came. Right-click a recording, <strong>Groove
+        Walls</strong>, to choose for that one. The choice is on the Mac for now.</td></tr>
+      <tr><td>Playback curve</td><td>The curve an old record was cut for. <strong>As Transferred</strong>, the default,
         leaves the sound as it came, which is right for transfers that are equalized already, such as the Great 78
-        Project's. Choose one of nine 78 and early LP curves to put it on the restored copy, and say under
-        <strong>Transfers</strong> whether you transferred through a phono stage (RIAA) or flat. A file that says what it
-        was equalized with is never equalized twice. Right-click a recording to give it its own curve.</td></tr>
-      <tr><td>Drift and wow</td><td>Where the speed drifts through a side, or swings once a turn because the disc's hole
-        is off centre, a sure measurement is shown on the recording's row as a suggestion; right-click it,
-        <strong>Drift and Wow</strong>, <strong>Correct</strong> to even it out, and it is restored again.</td></tr>
-      <tr><td>Speed</td><td>Many 78s were transferred at the wrong speed, so they sound a little too low and too slow, or
-        too high and too fast. Shellac &amp; Vinyl measures the pitch of the notes. <strong>Sure</strong>, the default,
-        writes the copy at the right speed where the notes agree clearly, and the row says so (speed +1.8&nbsp;%); where
-        they only partly agree, the row suggests it with a question mark and the speed is left alone. <strong>All</strong>
-        corrects every suggestion, <strong>Off</strong> none. Right-click a recording, <strong>Speed</strong>, to choose for
-        that one.</td></tr>
-      <tr><td>Pitch</td><td>The pitch the speed brings the music to. <strong>Auto</strong>, the default, puts A at 440 Hz
-        where the notes clearly lie outside the bands of the time. Choose 435, 440 or 452 for recordings you know follow
-        it, and right-click a recording to give it its own. Where the speed puts the disc near 80 rpm, the recording's row
-        says it was probably recorded at that speed.</td></tr>
-      <tr><td>Hum and buzz</td><td>Where a steady 50 or 60&nbsp;Hz tone (a mains hum, or a buzz with many tones above it)
-        is found in a recording, its row says so as a suggestion; right-click it, <strong>Hum</strong>,
-        <strong>Take Out</strong> to remove it, and it is restored again. <strong>50&nbsp;Hz</strong> and
-        <strong>60&nbsp;Hz</strong> name the pitch yourself.</td></tr>
-      <tr><td>Groove walls</td><td>A mono 78 transferred in stereo has the music on both walls of the groove, and both are
-        restored together. Where the walls are in opposite phase (a vertical cut) the copy is made from the difference, and
-        where one wall is far under the other it is left out; the recording's row says which. Right-click it,
-        <strong>Groove Walls</strong>, to choose Both, Left, Right or Vertical yourself, and it is restored again.</td></tr>
-      <tr><td>Correct if detected</td><td>Five switches for what may be corrected where it is found: clicks and
-        crackle, hum and buzz, drift and wow, speed and pitch, and the groove's walls. Clicks, speed and walls are on
-        from the start; hum and drift and wow are off, and a restored recording's row suggests them where they are
-        found. Under a recording you listen to, the same switches apply to that recording alone, and it is restored
-        again. On the Mac for now.</td></tr>
-      <tr><td>Profile</td><td><strong>Save as Profile…</strong> keeps your settings under a name of your own, to choose
-        again later. <strong>Default</strong> gives every setting the value the app starts with, and the pop-up says
-        <strong>Custom</strong> when you have changed one yourself. Recordings already restored keep their copies. On the
+        Project's. Choose one of nine 78 and early LP curves to put it on the restored copy. A file that says what it was
+        equalized with is never equalized twice. A label's curve is set per recording: right-click it,
+        <strong>Playback Curve</strong>.</td></tr>
+      <tr><td>Wrong speed</td><td>Many 78s were transferred at the wrong speed, so they sound a little too low and too
+        slow, or too high and too fast. Shellac &amp; Vinyl measures the pitch of the notes. <strong>Fix where
+        sure</strong>, the default, writes the copy at the right speed where the notes agree clearly, and the row says so
+        (speed +1.8&nbsp;%); where they only partly agree, the row says it was found and not corrected.
+        <strong>Fix all found</strong> corrects those too, <strong>Off</strong> none. Right-click a recording,
+        <strong>Speed</strong>, to choose for that one.</td></tr>
+      <tr><td>Tune A to</td><td>The pitch the speed brings the music to. <strong>Auto</strong>, the default, puts A at
+        440&nbsp;Hz where the notes clearly lie outside the bands of the time. Choose 435, 440 or 452 for recordings you
+        know follow it, and right-click a recording, <strong>Pitch</strong>, to give it its own. Where the speed puts the
+        disc near 80&nbsp;rpm, the recording's row says it was probably recorded at that speed.</td></tr>
+      <tr><td>Uneven speed</td><td>Where the speed drifts through a side, or swings once a turn because the disc's hole
+        is off centre (drift and wow), a sure measurement is evened out. One that is not sure is left, and the row says
+        so; right-click it, <strong>Uneven Speed</strong>, <strong>Correct</strong> to even it out, and it is restored
+        again.</td></tr>
+      <tr><td>Clicks and crackle</td><td>On from the start. Off leaves every click as it is and takes out the hiss alone,
+        for a collector who wants the surface kept. Its <strong>Method</strong>, under it, says how a click is told from a
+        cymbal, a plucked string or a trumpet's attack, so the music's attacks are not dulled: <strong>Compare the groove
+        walls</strong>, the default, for a mono record transferred in stereo; <strong>Learn from the lead-in</strong>,
+        from the record's own clicks before the music; <strong>Repair every click</strong> repairs all it finds. On the
         Mac for now.</td></tr>
+      <tr><td>Hiss and surface noise</td><td>On from the start. <strong>Hiss taken out by</strong>, under it, says how:
+        <strong>Auto</strong> chooses the better of two ways for each recording, so you do not need to listen to decide;
+        <strong>Classic filter</strong> or <strong>Trained model</strong> uses that one for every recording. It is the
+        hiss's alone: the clicks and the hum are the same whichever it is. Right-click a recording to give it its
+        own.</td></tr>
+      <tr><td>Hum and buzz</td><td>Where a steady 50 or 60&nbsp;Hz tone (a mains hum, or a buzz with many tones above
+        it) is clear, it is taken out. One that is not clear is left, and the row says it was found and not taken out;
+        right-click it, <strong>Hum</strong>, <strong>Take Out</strong> to remove it, and it is restored again.
+        <strong>50&nbsp;Hz</strong> and <strong>60&nbsp;Hz</strong> name the pitch yourself.</td></tr>
+      <tr><td>This recording</td><td>Under a recording you listen to, the same switches apply to that recording alone,
+        and it is restored again. On the Mac for now.</td></tr>
       <tr><td>Leveled copies</td><td>Off from the start. On: each restored recording also gets a second copy in the
         Leveled folder, at an even, comfortable level. It takes twice the disk space and a little
         longer. The restored copy is written either way, and is never leveled.</td></tr>
@@ -547,7 +561,7 @@
         the difference between loud and quiet recordings, a high number evens them out.</td></tr>
       <tr><td>Tame harshness</td><td>For the leveled copies only. On softens the harsh peaks of trumpets, sopranos and the
         top of an old disc.</td></tr>
-      <tr><td>Settings for leveled copies</td><td>The <strong>Settings…</strong> key beside Leveled copies opens the
+      <tr><td>Loudness…</td><td>The <strong>Loudness…</strong> key beside Leveled copies opens the
         target loudness, the ceiling for the peaks, the compressor's ratio, threshold and speed, and a nine-band Graphic
         EQ, each within its limits. <strong>Reset</strong> puts everything back to the usual copy, which is also what
         you get when nothing is set. A recording that has started keeps what it started with. On the Mac for now.</td></tr>
@@ -571,10 +585,10 @@
       <code>uninstall.sh</code>, in <code>~/.local/opt/shellac-and-vinyl</code>, removes it again; your list and
       settings stay in <code>~/.local/share/Shellac &amp; Vinyl/</code> until you delete that folder.</p></div>
     <div class="card"><h3>What is different from the Mac</h3><p>It reads WAV, FLAC and MP3, and writes FLAC, or MP3 for an MP3 (V0, or a constant 320 kbps if you choose). Three things are the Mac's
-      alone for now: Setup, File type with Sample rate, and Split into Tracks. Writing MP3 copies needs
+      alone for now: Setup, Save copies as with Sample rate, and Split into Tracks. Writing MP3 copies needs
       LAME on your system (<code>libmp3lame0</code> on Debian and Ubuntu); hearing before and after needs PulseAudio
-      or PipeWire, which a desktop has. The Model denoise needs about 4 GB of memory free for a recording (about
-      7 GB on Intel and AMD processors); with less, the recording is restored with Classic and its row says so.</p></div>
+      or PipeWire, which a desktop has. The trained model needs about 4 GB of memory free for a recording (about
+      7 GB on Intel and AMD processors); with less, the recording is restored with the classic filter and its row says so.</p></div>
   </div>
   <div class="card" style="margin-top:20px">
     <h3>From a terminal</h3>
@@ -626,7 +640,7 @@
     <details>
       <summary>Which files can I add?</summary>
       <div><p>On the Mac: MP3, M4A and AAC, WAV, AIFF, FLAC, CAF, MP4 and M4B. The copies are 24-bit Apple Lossless
-        (.m4a), or FLAC, WAV, AIFF or MP3 if you choose one under File type; Sample rate there sets the copies' rate
+        (.m4a), or FLAC, WAV, AIFF or MP3 if you choose one under Save copies as; Sample rate there sets the copies' rate
         (As the Original by default; an MP3 holds 44.1 and 48 kHz). On Linux: WAV, FLAC and MP3. A FLAC or a WAV comes back as
         24-bit FLAC, an MP3 as MP3 (V0, or 320 kbps if you choose). The original's tags are kept in every case.</p></div>
     </details>
@@ -663,10 +677,10 @@
 <!-- Purchases -->
 <section id="purchases">
   <p class="kicker">Purchases</p>
-  <h2>On the Mac: 100 recordings free, then one purchase</h2>
+  <h2>On the Mac: 300 recordings free, then one purchase</h2>
   <p class="intro">This applies to the Mac version. The Linux version is free of charge.</p>
   <div class="price">
-    <div><p class="big">100 recordings free</p><p>Your first 100 recordings are free, with everything working; one left as
+    <div><p class="big">300 recordings free</p><p>Your first 300 recordings are free, with everything working; one left as
       it is costs none. The line at the bottom of the window says how many are left. The count is checked when a
       recording starts, never in the middle of one.</p></div>
     <div><p class="big">One purchase</p><p>After them, one purchase unlocks Shellac &amp; Vinyl permanently: one per
@@ -676,7 +690,7 @@
       handled by Apple's App Store.</p></div>
   </div>
   <p class="road-note"><b>The beta:</b> the Mac version is in public beta. Install Apple's free TestFlight app on
-    your Mac and open <a href="https://testflight.apple.com/join/UYAvPVcg">the beta's link</a>. The first 100 recordings are free in the beta as they will
+    your Mac and open <a href="https://testflight.apple.com/join/UYAvPVcg">the beta's link</a>. The first 300 recordings are free in the beta as they will
     be in the store, and a purchase made in a beta is not charged.</p>
 </section>
 
