@@ -404,8 +404,8 @@
 <section id="start">
   <p class="kicker">Getting started</p>
   <h2>Three steps, then leave it to run</h2>
-  <p class="intro">You need your recordings as files on your computer. Shellac &amp; Vinyl does not record from a turntable, and it
-    asks for no permissions when you open it. Recorded flat, or through a phono stage? Recorded through and Playback curve,
+  <p class="intro">You need your recordings as files on your computer, or, on the Mac from version 1.0.2, a
+    turntable to <a href="#record">record them from</a>. Recorded flat, or through a phono stage? Recorded through and Playback curve,
     under <a href="#settings">the list's settings</a>, put the record's playback curve on the restored copy. A whole LP
     side can be added as one file: on the Mac the app finds the gaps between its tracks, and Split into Tracks… on its
     row restores each track on its own.</p>
@@ -483,6 +483,28 @@
       as it goes: open the app again and it continues. A recording that was in the middle starts again from its
       beginning; the finished ones stay finished.</p></div>
   </div>
+</section>
+
+<!-- Recording (the Mac) -->
+<section id="record">
+  <p class="kicker">Recording, on the Mac from version 1.0.2</p>
+  <h2>From your turntable to the list</h2>
+  <p class="intro">You need a turntable with USB, or one with a phono stage into an audio interface (USB or Thunderbolt). Press
+    <strong>Record…</strong> (⌘R), then <strong>Record</strong>, and put the needle down. The recording starts and stops by
+    itself, and the app waits for the next side.</p>
+  <div class="grid g2">
+    <div class="card"><h3>Why does it ask for the microphone?</h3><p>macOS calls every audio input a microphone, also a
+      turntable. It asks once, the first time you press Record. If you answered no, turn on Shellac &amp; Vinyl in System
+      Settings → Privacy &amp; Security → Microphone.</p></div>
+    <div class="card"><h3>My turntable is not in the list</h3><p>Check the cable, and that the interface is switched on: it
+      appears by itself. The Mac's own microphone and Bluetooth are not offered.</p></div>
+    <div class="card"><h3>It says Too loud</h3><p>The peaks were cut off, and that cannot be repaired. Turn the level down on
+      the turntable or the interface and record the side again. A little too low does far less harm.</p></div>
+    <div class="card"><h3>It stopped too early, or not at all</h3><p>Press <strong>Keep Recording</strong> while it counts down,
+      and the side goes on until you press <strong>Stop</strong>. <strong>Start Now</strong> starts without waiting for the needle.</p></div>
+  </div>
+  <p class="fine" style="margin-top:22px">The sides are 24-bit FLAC files in <em>Recordings</em>, in the folder you chose for the copies. The app never changes or
+    deletes them, and recording costs none of the free recordings.</p>
 </section>
 
 <!-- Settings -->
@@ -666,6 +688,7 @@
     <table>
       <tr><th>Keys</th><th>Action</th></tr>
       <tr><td>⌘O</td><td>Add Files… (Mac)</td></tr>
+      <tr><td>⌘R</td><td>Record a Side… (Mac, from version 1.0.2)</td></tr>
       <tr><td>Space</td><td>Pause and go on, while a recording plays</td></tr>
       <tr><td>Esc</td><td>Stop the recording that plays</td></tr>
       <tr><td>⌘?</td><td>The manual (Mac; on Linux, the ? key in the window)</td></tr>
