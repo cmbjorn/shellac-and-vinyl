@@ -79,12 +79,12 @@
       radial-gradient(700px 360px at 50% -10%, rgba(var(--glow), .10), transparent 70%),
       var(--dark);
   }
-  .hero .wrap { padding-top: 72px; }
-  .hero-icon { display: block; width: 128px; height: 128px; margin: 0 auto 14px; }
+  .hero .wrap { padding-top: 30px; }
+  .hero-icon { display: block; width: 76px; height: 76px; margin: 0 auto 8px; }
   .eyebrow { color: #ffa64d; font-size: 12.5px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 16px; }
-  .hero h1 { font: italic 600 clamp(44px, 8vw, 84px)/1.02 ui-serif, "New York", Georgia, serif; margin: 0 auto 22px; max-width: 13em; }
-  .hero .lede { color: var(--dark-text); font-size: clamp(19px, 2.6vw, 24px); margin: 0 auto 18px; max-width: 30em; }
-  .hero .sub { color: var(--dark-muted); font-size: clamp(16px, 2vw, 18px); margin: 0 auto 30px; max-width: 36em; }
+  .hero h1 { font: italic 600 clamp(44px, 6vw, 68px)/1.02 ui-serif, "New York", Georgia, serif; margin: 0 auto 14px; max-width: 13em; }
+  .hero .lede { color: var(--dark-text); font-size: clamp(19px, 2.6vw, 24px); margin: 0 auto 10px; max-width: 30em; }
+  .hero .sub { color: var(--dark-muted); font-size: clamp(16px, 2vw, 18px); margin: 0 auto 20px; max-width: 48em; text-wrap: balance; }
   .hero.small { padding-bottom: 64px; }
   .hero.small .wrap { padding-top: 56px; }
   .hero.small h1 { font-size: clamp(34px, 5.4vw, 54px); max-width: 16em; }
@@ -152,6 +152,7 @@
   figure.shot figcaption { color: var(--muted); font-size: 14px; margin-top: 12px; }
   .band figure.shot { margin: 0 0 32px; }
   .band figure.shot figcaption { color: var(--dark-muted); }
+  .hero figure.shot figcaption { color: var(--dark-muted); }
 
   /* Inside a track (illustration) */
   .inside { background: var(--surface); border: 1px solid var(--rule); border-radius: 18px; padding: 26px 28px 10px; box-shadow: var(--shadow); }
@@ -380,7 +381,6 @@
     .glance > div:last-child { border-bottom: 0; }
     .top nav a { padding: 6px 7px; }
     .closing { padding: 44px 20px; }
-    .hero-icon { width: 104px; height: 104px; }
     .listen { padding: 20px 16px; }
     .records { gap: 8px; }
     .records button { padding: 11px 12px; }
@@ -411,7 +411,7 @@
 
 <div class="hero">
   <div class="wrap">
-    <img class="hero-icon" src="images/icon-restore.png" width="128" height="128" alt="">
+    <img class="hero-icon" src="images/icon-restore.png" width="76" height="76" alt="">
     <p class="eyebrow">For worn 78s and LPs · Mac · Linux</p>
     <h1>Shellac &amp; Vinyl</h1>
     <p class="lede"><strong>Restore 78s and LPs.</strong></p>
@@ -422,6 +422,10 @@
       <a class="btn ghost" href="#getit">Download for Linux</a>
       <a class="btn ghost" href="https://testflight.apple.com/join/UYAvPVcg">Get the Mac beta on TestFlight</a>
     </div>
+    <figure class="shot">
+      <img src="images/workshop-listen-restore.jpg?v=3" width="760" height="639" alt="The Shellac &amp; Vinyl window: the settings in groups at the top, and under them a recording playing, with Before, After, Leveled and Removed, the recording's shape with what was taken out in red, and the switches for this recording alone">
+      <figcaption>The app on the Mac. What was taken out is drawn in red.</figcaption>
+    </figure>
     <ul class="facts">
       <li>Works offline</li>
       <li>Nothing uploaded</li>
@@ -662,10 +666,6 @@
       </ul>
     </div>
   </div>
-  <figure class="shot">
-    <img src="images/workshop-listen-restore.jpg?v=3" width="760" height="639" loading="lazy" alt="The Shellac &amp; Vinyl window: the settings in groups at the top, and under them a recording playing, with Before, After, Leveled and Removed, the recording's shape with what was taken out in red, and the switches for this recording alone">
-    <figcaption>The app on the Mac. What was taken out is drawn in red.</figcaption>
-  </figure>
   <h3 style="margin-top:44px">On the Mac and on Linux</h3>
   <div class="table-card" style="margin-top:12px">
     <table>
