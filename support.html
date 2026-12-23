@@ -419,9 +419,9 @@
       list stops, so recordings added after that wait for Start.</p></div>
   </div>
   <figure class="shot">
-    <img src="images/workshop-restore.jpg" width="760" height="449" alt="The Shellac &amp; Vinyl window with the settings at the top and the list of recordings below">
+    <img src="images/workshop-restore.jpg" width="760" height="639" alt="The Shellac &amp; Vinyl window with the settings at the top and the list of recordings below">
     <figcaption>The settings are at the top (here with Leveled copies turned on), the list of recordings below, and the
-      status line at the bottom. Each row says what was done to that recording, such as a corrected speed.</figcaption>
+      status line at the bottom. The pictures are of the Mac's window, with example recordings. Each row says what was done to that recording, such as a corrected speed.</figcaption>
   </figure>
   <div class="note" style="margin-top:32px">
     <p><strong>Where the copies are.</strong> Each restored recording is written into your output folder as
@@ -459,11 +459,16 @@
       restored copy, <strong>Leveled</strong> is there when a leveled copy was written, and <strong>Removed</strong> plays
       what was taken out (Before minus After): it should be clicks, crackle and hiss, not the music. Switching keeps the place,
       so you hear the same bar of music both ways, and Before plays at the copy's loudness, so the difference you hear is what was removed. A recording with an amber mark starts just before the part its reason is about; a green one where
-      the music starts. Click the line to hear another place. Space pauses, Esc stops, and the list continues restoring while you listen. If you hear music in Removed, or clicks and hiss left in After, press <strong>Restore again</strong> at the right of the bar for <strong>Gentler</strong> or <strong>Stronger</strong>: the recording goes back into the list and its new copy replaces the old one; the original never changes. Right-click the row, then <strong>Strength</strong>, for the same.</p>
+      the music starts. Click the line to hear another place. Space pauses, Esc stops, and the list continues restoring while you listen. If you hear music in Removed, or clicks and hiss left in After, press <strong>−</strong> on its row to take out less, or <strong>+</strong> to take out more: the recording goes back into the list and its new copy replaces the old one; the original never changes. Right-click the row, then <strong>Strength</strong>, for the same.</p>
   </div>
   <figure class="shot">
-    <img src="images/workshop-listen-restore.jpg" width="760" height="449" loading="lazy" alt="One recording playing, with Before, After, Leveled and Removed under its row">
+    <img src="images/workshop-listen-restore.jpg" width="760" height="639" loading="lazy" alt="One recording playing, with Before, After, Leveled and Removed under its row, and its shape with what was taken out in red">
   </figure>
+  <div class="card" style="margin-top:28px">
+    <h3>A preview first</h3>
+    <p>On the Mac, <strong>Preview</strong> on a row restores 30 seconds from the middle of the music, so you can hear what
+      the restoration takes out before the whole recording is done. Change a setting and preview again. Pause the list first if it is running.</p>
+  </div>
   <div class="card" style="margin-top:28px">
     <h3>Seeing what was taken out</h3>
     <p>The <strong>spectrum key</strong> on a restored row (the waveform with a magnifying glass, beside the play key)
@@ -530,7 +535,7 @@
         values recommended for most records; <strong>Leave as transferred</strong> takes nothing out and corrects nothing,
         and only trims the ends. <strong>Save These Settings…</strong> keeps yours under a name of your own, to choose
         again later; the pop-up says <strong>Custom</strong> when you have changed one yourself. No setting changes the
-        transfer's facts below. Recordings already restored keep their copies. On the Mac for now.</td></tr>
+        transfer's facts below. Recordings already restored keep their copies.</td></tr>
       <tr><td>Recorded through</td><td>Whether your records were recorded through a phono stage or a USB turntable, as
         most are, or flat, without one. The app asks it the first time it starts (on the Mac for now); it decides how a
         playback curve is put on.</td></tr>
@@ -539,7 +544,7 @@
         and where one wall is far under the other it is left out; the recording's row says which, and a stereo
         recording stays in stereo. <strong>Make mono</strong> restores both walls as one for every recording;
         <strong>Keep as stereo</strong> keeps both channels as they came. Right-click a recording, <strong>Groove
-        Walls</strong>, to choose for that one. The choice is on the Mac for now.</td></tr>
+        Walls</strong>, to choose for that one. On Linux it is chosen that way alone for now.</td></tr>
       <tr><td>Playback curve</td><td>The curve an old record was cut for. <strong>As Transferred</strong>, the default,
         leaves the sound as it came, which is right for transfers that are equalized already, such as the Great 78
         Project's. Choose one of nine 78 and early LP curves to put it on the restored copy. A file that says what it was
@@ -575,7 +580,7 @@
         right-click it, <strong>Hum</strong>, <strong>Take Out</strong> to remove it, and it is restored again.
         <strong>50&nbsp;Hz</strong> and <strong>60&nbsp;Hz</strong> name the pitch yourself.</td></tr>
       <tr><td>This recording</td><td>Under a recording you listen to, the same switches apply to that recording alone,
-        and it is restored again. On the Mac for now.</td></tr>
+        and it is restored again.</td></tr>
       <tr><td>Leveled copies</td><td>Off from the start. On: each restored recording also gets a second copy in the
         Leveled folder, at an even, comfortable level. It takes twice the disk space and a little
         longer. The restored copy is written either way, and is never leveled.</td></tr>
@@ -586,7 +591,7 @@
       <tr><td>Loudness…</td><td>The <strong>Loudness…</strong> key beside Leveled copies opens the
         target loudness, the ceiling for the peaks, the compressor's ratio, threshold and speed, and a nine-band Graphic
         EQ, each within its limits. <strong>Reset</strong> puts everything back to the usual copy, which is also what
-        you get when nothing is set. A recording that has started keeps what it started with. On the Mac for now.</td></tr>
+        you get when nothing is set. A recording that has started keeps what it started with.</td></tr>
       <tr><td>Turbo</td><td>Restores several recordings at once, for a long list when you are not using the computer for
         anything else. The fan may run, and music playing in another app may stutter. It is off again the next time
         you open the app.</td></tr>
@@ -606,8 +611,8 @@
       desktop's menu. <code>./shellac-and-vinyl</code> in the same folder starts it without installing.
       <code>uninstall.sh</code>, in <code>~/.local/opt/shellac-and-vinyl</code>, removes it again; your list and
       settings stay in <code>~/.local/share/Shellac &amp; Vinyl/</code> until you delete that folder.</p></div>
-    <div class="card"><h3>What is different from the Mac</h3><p>It reads WAV, FLAC and MP3, and writes FLAC, or MP3 for an MP3 (V0, or a constant 320 kbps if you choose). Three things are the Mac's
-      alone for now: Setup, Save copies as with Sample rate, and Split into Tracks. Writing MP3 copies needs
+    <div class="card"><h3>What is different from the Mac</h3><p>It reads WAV, FLAC and MP3, and writes FLAC, or MP3 for an MP3 (V0, or a constant 320 kbps if you choose). Not on Linux yet: Preview, Split into Tracks,
+      the kind of file and the sample rate under Save copies as, the clicks' Method, and recording from a turntable. Writing MP3 copies needs
       LAME on your system (<code>libmp3lame0</code> on Debian and Ubuntu); hearing before and after needs PulseAudio
       or PipeWire, which a desktop has. The trained model needs about 4 GB of memory free for a recording (about
       7 GB on Intel and AMD processors); with less, the recording is restored with the classic filter and its row says so.</p></div>
