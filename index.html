@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shellac &amp; Vinyl – Restore 78s and LPs</title>
-<meta name="description" content="Shellac & Vinyl cleans up recordings of worn 78s and LPs, on the Mac and Linux: fewer clicks, less hiss, no music added. Your original files are not changed. Hear eight old records before and after.">
+<meta name="description" content="Shellac & Vinyl cleans recordings of worn 78s and LPs, on the Mac and Linux. Fewer clicks, less hiss, no music added. Hear eight old records before and after.">
 <meta property="og:title" content="Shellac & Vinyl">
 <meta property="og:description" content="Restore 78s and LPs. For the Mac and Linux.">
 <meta property="og:image" content="https://cmbjorn.github.io/shellac-and-vinyl/images/icon-restore.png">
@@ -125,14 +125,14 @@
   .card p { color: var(--muted); font-size: 15.5px; }
   .card .tagline { color: var(--accent); font-size: 12.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 6px; }
 
-  /* At a glance: the whole app in six short answers */
+  /* At a glance: the app in four short answers */
   .glance {
-    display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; border-radius: 20px; overflow: hidden;
+    display: grid; grid-template-columns: 1fr 1fr; margin: 0; border-radius: 20px; overflow: hidden;
     background: var(--surface); border: 1px solid var(--rule); box-shadow: var(--shadow);
   }
   .glance > div { padding: 22px 24px 8px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
-  .glance > div:nth-child(3n) { border-right: 0; }
-  .glance > div:nth-last-child(-n+3) { border-bottom: 0; }
+  .glance > div:nth-child(2n) { border-right: 0; }
+  .glance > div:nth-last-child(-n+2) { border-bottom: 0; }
   .glance dt { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; margin: 0 0 6px; }
   .glance dd { margin: 0 0 14px; font-size: 16.5px; line-height: 1.5; }
   .glance dd small { display: block; color: var(--muted); font-size: 14px; margin-top: 4px; }
@@ -208,21 +208,6 @@
   .tile p { color: var(--dark-muted); font-size: 14.5px; }
   .tile .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 8px; vertical-align: 1px; }
 
-  /* Roadmap */
-  .road { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
-  .road .step { position: relative; padding-top: 30px; }
-  .road .step::before { content: ""; position: absolute; top: 8px; left: 0; right: -16px; height: 2px; background: var(--rule); }
-  .road .step:last-child::before { right: 0; background: linear-gradient(90deg, var(--rule), transparent); }
-  .road .step::after {
-    content: ""; position: absolute; top: 2px; left: 0; width: 14px; height: 14px; border-radius: 50%;
-    background: var(--bg); border: 2px solid var(--accent);
-  }
-  .road .step.now::after { background: var(--accent); }
-  .road .when { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 12px; }
-  .road ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-  .road li { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 14px 16px; box-shadow: var(--shadow); }
-  .road li b { display: block; font-size: 16px; margin-bottom: 2px; }
-  .road li span { color: var(--muted); font-size: 14.5px; line-height: 1.5; display: block; }
   .road-note { color: var(--muted); font-size: 14.5px; margin: 18px 0 0; }
 
   /* Price */
@@ -352,20 +337,11 @@
     .g4, .records, .numbers { grid-template-columns: 1fr 1fr; }
     .price > div { border-right: 0; border-bottom: 1px solid var(--rule); }
     .price > div:last-child { border-bottom: 0; }
-    .glance { grid-template-columns: 1fr 1fr; }
-    .glance > div:nth-child(3n) { border-right: 1px solid var(--rule); }
-    .glance > div:nth-child(2n) { border-right: 0; }
-    .glance > div:nth-last-child(-n+3) { border-bottom: 1px solid var(--rule); }
-    .glance > div:nth-last-child(-n+2) { border-bottom: 0; }
     .tiles { grid-template-columns: 1fr 1fr; }
     .inside { padding: 22px 18px 6px; }
     .inside .tag { font-size: 22px; }
     .inside .tag .sub { font-size: 20px; }
     .inside .axis { font-size: 19px; }
-    .road { grid-template-columns: 1fr; gap: 26px; }
-    .road .step { padding: 0 0 0 30px; }
-    .road .step::before { top: 8px; bottom: -26px; left: 6px; right: auto; width: 2px; height: auto; }
-    .road .step:last-child::before { bottom: 0; background: linear-gradient(180deg, var(--rule), transparent); }
     section { padding-top: 64px; }
     .steps3 { gap: 30px; }
   }
@@ -376,7 +352,7 @@
     .inside .curve { stroke-width: 6; }
     .inside .tag .sub { display: none; }
     .glance { grid-template-columns: 1fr; }
-    .glance > div, .glance > div:nth-child(3n) { border-right: 0; }
+    .glance > div { border-right: 0; }
     .glance > div:nth-last-child(-n+2) { border-bottom: 1px solid var(--rule); }
     .glance > div:last-child { border-bottom: 0; }
     .top nav a { padding: 6px 7px; }
@@ -415,7 +391,7 @@
     <p class="eyebrow">For worn 78s and LPs · Mac · Linux</p>
     <h1>Shellac &amp; Vinyl</h1>
     <p class="lede"><strong>Restore 78s and LPs.</strong></p>
-    <p class="sub">Add your recordings and press Start. You get cleaned copies with fewer clicks and less hiss. Your original files are not changed.</p>
+    <p class="sub">Add your recordings and press Start. You get new copies with fewer clicks and less hiss. Your originals are not changed.</p>
     <p class="status">Free for Linux · Public beta for the Mac</p>
     <div class="buttons">
       <a class="btn primary" href="#hear">Hear eight old records</a>
@@ -438,8 +414,7 @@
 <!-- Hear it: eight recordings, each for a thing the app does (T378; made with a new list's settings, docs/decisions.md 2026-12-23) -->
 <section id="hear">
   <h2>Eight old records</h2>
-  <p class="intro">Each one shows something the app does. Press play and switch between the versions. All were made with the settings
-    the app starts with.</p>
+  <p class="intro">Press play and switch between the versions. All were made with the settings the app starts with.</p>
   <div class="listen">
     <div class="records" role="group" aria-label="Recording">
       <button type="button" aria-pressed="true" data-about="about-danse" data-kind="orchestra" data-shows="noise" data-before="audio/danse-macabre-1925-before.mp3" data-restored="audio/danse-macabre-1925-restored.mp3" data-leveled="audio/danse-macabre-1925-leveled.mp3" data-removed="audio/danse-macabre-1925-removed.mp3"><i>Surface noise</i><b>Danse macabre</b><span>Orchestra, 1925</span></button>
@@ -467,7 +442,7 @@
 
     <div class="about" id="about-danse">
       <p class="who"><strong>Danse macabre</strong>, by Camille Saint-Saëns. Leopold Stokowski and the Philadelphia Orchestra, Victor, 1925.</p>
-      <p>A quiet passage under loud surface noise. The trained model took out the noise and left the music as it was.</p>
+      <p>Quiet music under loud surface noise.</p>
       <dl class="numbers">
         <div><dt>hiss, in the quiet parts</dt><dd>−18 dB</dd></div>
         <div><dt>music</dt><dd>−0.1 dB</dd></div>
@@ -478,7 +453,7 @@
     </div>
     <div class="about" id="about-panama">
       <p class="who"><strong>Panama</strong>, by William H. Tyers. The Friars Society Orchestra, later the New Orleans Rhythm Kings, Gennett, 1922.</p>
-      <p>A worn record that crackles all the way through. This is a mono record transferred in stereo, so the app could use both walls of the groove.</p>
+      <p>It crackles all the way through. The record is mono but was transferred in stereo, so the app could use both walls of the groove.</p>
       <dl class="numbers">
         <div><dt>hiss, in the quiet parts</dt><dd>−17 dB</dd></div>
         <div><dt>music</dt><dd>−0.3 dB</dd></div>
@@ -489,7 +464,7 @@
     </div>
     <div class="about" id="about-payanca">
       <p class="who"><strong>La payanca</strong>, by Augusto Berto. Orquesta Típica Ferrer, Victor, 1918.</p>
-      <p>A good record with a steady hiss. The trained model took it out.</p>
+      <p>A good record with a steady hiss.</p>
       <dl class="numbers">
         <div><dt>hiss, in the quiet parts</dt><dd>−19 dB</dd></div>
         <div><dt>music</dt><dd>0.0 dB</dd></div>
@@ -500,7 +475,7 @@
     </div>
     <div class="about" id="about-rodriguez">
       <p class="who"><strong>Rodríguez Peña</strong>, by Vicente Greco. The Victor Orchestra, 1916.</p>
-      <p>A very quiet transfer, 17 dB below La payanca. Leveled, the two are 2 dB apart. Try Leveled here, but not with the volume all the way up.</p>
+      <p>A very quiet transfer, 17 dB below La payanca. Leveled, the two are 2 dB apart. Turn the volume down before you try Leveled.</p>
       <dl class="numbers">
         <div><dt>hiss, in the quiet parts</dt><dd>−20 dB</dd></div>
         <div><dt>music</dt><dd>−0.2 dB</dd></div>
@@ -511,7 +486,7 @@
     </div>
     <div class="about" id="about-garufa">
       <p class="who"><strong>Una noche de garufa</strong>, by Eduardo Arolas. Celestino Ferrer's orchestra, Victor, 1915.</p>
-      <p>The A was at 428 Hz. The app brought it to 440, which is 2.8 % faster. You can keep the pitch as it was, or choose another. Before plays at the new speed here, so that you can switch in place.</p>
+      <p>The A was at 428 Hz. The app brought it to 440, 2.8 % faster. You can keep the pitch as it was, or choose another. Before also plays at the new speed here.</p>
       <dl class="numbers">
         <div><dt>hiss, in the quiet parts</dt><dd>−18 dB</dd></div>
         <div><dt>music</dt><dd>0.0 dB</dd></div>
@@ -522,7 +497,7 @@
     </div>
     <div class="about" id="about-choclo">
       <p class="who"><strong>El choclo</strong>, by Ángel Villoldo. The Victor Orchestra, 1912.</p>
-      <p>The speed swung a little for each turn of the record. The app measured the swing and evened it out.</p>
+      <p>The speed swung a little with each turn of the record. The app evened it out.</p>
       <dl class="numbers">
         <div><dt>hiss, in the quiet parts</dt><dd>−19 dB</dd></div>
         <div><dt>music</dt><dd>0.0 dB</dd></div>
@@ -533,7 +508,7 @@
     </div>
     <div class="about" id="about-rachmaninoff">
       <p class="who"><strong>Prelude in C sharp minor</strong>, by Sergei Rachmaninoff, who plays it himself. Victor, 1921.</p>
-      <p>Solo piano is hard to clean: between the notes there is only the noise. The speed was corrected by 1.8 % and evened out. Before plays at the new speed here.</p>
+      <p>Solo piano is hard to clean: between the notes there is only noise. The speed was corrected by 1.8 % and evened out. Before also plays at the new speed here.</p>
       <dl class="numbers">
         <div><dt>hiss, in the quiet parts</dt><dd>−22 dB</dd></div>
         <div><dt>music</dt><dd>0.0 dB</dd></div>
@@ -544,7 +519,7 @@
     </div>
     <div class="about" id="about-caruso">
       <p class="who"><strong>Ombra mai fu</strong>, from Xerxes, by George Frideric Handel. Enrico Caruso, 1920.</p>
-      <p>Listen between the phrases, where the surface noise lies bare. The trained model took it out and kept the voice.</p>
+      <p>Listen between the phrases, where you hear only the noise.</p>
       <dl class="numbers">
         <div><dt>hiss, in the quiet parts</dt><dd>−20 dB</dd></div>
         <div><dt>music</dt><dd>0.0 dB</dd></div>
@@ -553,11 +528,10 @@
         <div><dt>loudness, restored → leveled</dt><dd>−25.3 → −19.3 LUFS</dd></div>
       </dl>
     </div>
-    <p class="fine"><strong>Before</strong> is the transfer as it was. <strong>Restored</strong> is the app's copy, with the music at the same
-      level. <strong>Leveled</strong> is a second copy, for playing beside other music. <strong>Removed</strong> is what was taken out; it is
-      here for the first three records. The clips are as loud as the files, but Danse macabre and Panama are so quiet
-      that all but Leveled are turned up here, by 6 and 5 dB. Louder often sounds better, so judge the cleaning by Before and Restored. The numbers
-      are for the whole side; hiss is 4 to 8 kHz, music 200 Hz to 4 kHz.</p>
+    <p class="fine"><strong>Before</strong> is the original. <strong>Restored</strong> is the app's copy. <strong>Leveled</strong> is a second copy,
+      for playing beside other music. <strong>Removed</strong> is what was taken out, here for the first three records.
+      Danse macabre and Panama are very quiet, so all but Leveled are turned up here, by 6 and 5 dB. Louder often sounds better, so
+      judge the cleaning by Before and Restored. The numbers are for the whole side. Hiss is 4 to 8 kHz, music 200 Hz to 4 kHz.</p>
     <p class="fine">Transfers by the Great 78 Project: <a href="https://archive.org/details/78_danse-macabre-dance-of-death_philadelphia-symphony-orchestra-saint-sens-leopold_gbia0335078a">Danse macabre</a>,
       <a href="https://archive.org/details/78_panama_friars-society-orchestra-tyers-husk-ohara_gbia0457373a">Panama</a>,
       <a href="https://archive.org/details/78_prelude-in-c-sharp-minor_sergei-rachmaninoff-rachmaninoff_gbia0170391a">Prelude</a>,
@@ -573,34 +547,29 @@
 <section id="glance">
   <h2>The app in short</h2>
   <dl class="glance" style="margin-top:26px">
-    <div><dt>What it is</dt><dd>An app for Mac and Linux that cleans up recordings of worn records.</dd></div>
-    <div><dt>What you do</dt><dd>Choose a folder, add your recordings and press Start.</dd></div>
-    <div><dt>What you get</dt><dd>A restored copy of each recording, as a new file.</dd></div>
-    <div><dt>What it leaves alone</dt><dd>Your original files, and any recording it cannot improve without harming the music.</dd></div>
     <div><dt>What you need</dt><dd>Your recordings as files, and a Mac with Apple silicon or a Linux computer.
-      <small>On the Mac it can also record from a turntable, from version 1.0.2.</small></dd></div>
+      <small>The Mac can also record from a turntable, from version 1.0.2.</small></dd></div>
+    
+    <div><dt>What it leaves alone</dt><dd>Your originals, and recordings where even the gentlest setting harms the music.</dd></div>
+    <div><dt>What it cannot do</dt><dd>Bring back sound that is worn away, or mend scratches longer than 20 milliseconds. Some noise is always left.</dd></div>
     <div><dt>What it costs</dt><dd>Linux: nothing. Mac: the first 300 recordings are free, then you buy it once.
-      <small>No subscription and no account.</small></dd></div>
+      <small>No subscription.</small></dd></div>
   </dl>
 </section>
 
 <!-- What is AI and what is not (Christian, 2026-12-23); the numbers are held to the code by T378d -->
 <section id="ai">
   <h2>What is AI, and what is not</h2>
-  <p class="intro">Only one step can use AI: taking out hiss. It removes noise and adds no music. The rest is measuring and
-    filtering.</p>
+  <p class="intro">Only one step can use AI: taking out hiss. It takes noise away and adds no music.</p>
   <div class="table-card">
     <table>
       <tr><th>Step</th><th>How</th><th>AI?</th></tr>
-      <tr><td>Hiss and surface noise</td><td>A classic filter or a trained model. The app tries both on each recording and picks one, or you
-        choose yourself.</td><td class="part"><b>Only the trained model</b></td></tr>
-      <tr><td>Clicks and crackle</td><td>The damaged instant is replaced, using the sound just before and after it, or the other wall of
-        the groove if that is whole.</td><td>No</td></tr>
+      <tr><td>Hiss and surface noise</td><td>A classic filter or a trained model. The app tries both and picks one, or you choose.</td><td class="part"><b>Only the trained model</b></td></tr>
+      <tr><td>Clicks and crackle</td><td>The damaged instant is filled in from the sound around it, or from the other wall of the groove.</td><td>No</td></tr>
       <tr><td>Hum and buzz</td><td>The steady tone is measured and filtered out.</td><td>No</td></tr>
-      <tr><td>Speed and pitch</td><td>The pitch of the notes is measured, and the copy plays a little faster or slower.</td><td>No</td></tr>
+      <tr><td>Speed and pitch</td><td>The pitch is measured, and the copy plays a little faster or slower.</td><td>No</td></tr>
       <tr><td>Playback curve</td><td>A formula for each kind of record.</td><td>No</td></tr>
-      <tr><td>How much to take out</td><td>The app tries several settings on the hardest parts, and measures the noise left and the music
-        lost.</td><td>No</td></tr>
+      <tr><td>How much to take out</td><td>The app tries several settings, and measures the noise left and the music lost.</td><td>No</td></tr>
       <tr><td>Leveled copy</td><td>Volume, light compression, a little more bass and softer peaks.</td><td>No</td></tr>
     </table>
   </div>
@@ -608,29 +577,25 @@
     <div class="card">
       <h3>Is anything added?</h3>
       <p>No new notes, no invented treble and no echo. Mono stays mono, and stereo stays stereo.</p>
-      <p>A click leaves a gap that has to be filled. On the eight records above the fill lasts under half a millisecond on
+      <p>When a click is taken out, the gap has to be filled. On the eight records above the fill lasts under half a millisecond on
         average. It is never longer than 20 milliseconds.</p>
-      <p>The model estimates the music under the noise, and it can be a little wrong. Mostly it takes some faint treble along with
-        the hiss. The app checks every result against the original.</p>
+      <p>The model can be a little wrong. Mostly it takes some faint treble along with the hiss. The app checks every result against
+        the original.</p>
     </div>
     <div class="card">
       <h3>The trained model</h3>
       <p>It is a neural network for old gramophone records, made by Eloi Moliner and Vesa Välimäki and
         <a href="https://arxiv.org/abs/2202.08702">published in 2022</a>. The app uses it as they released it.</p>
-      <p>They added real noise from 1,386 old 78s to about 40 hours of clean classical recordings, and trained the network to
+      <p>They took about 40 hours of clean classical recordings, added real noise from 1,386 old 78s, and trained the network to
         get the clean sound back.</p>
-      <p>It first estimates the noise, then uses that to clean the sound. It works up to about 10 kHz. The classic filter takes the
-        rest.</p>
-      <p>It does not compose or generate music, and the same recording gives the same result every time. It runs on your computer and
-        does not learn from your recordings.</p>
+      <p>It works up to about 10 kHz. The classic filter takes the rest.</p>
+      <p>It does not generate music. It runs on your computer and does not learn from your recordings.</p>
     </div>
     <div class="card">
       <h3>Check it, or turn it off</h3>
-      <p>Press Removed to hear exactly what was taken out. It should be clicks and hiss. If you clearly hear music, choose a
-        gentler strength.</p>
-      <p>The app uses the model only where its own checks find no harm to the music. That was all eight records above.</p>
-      <p>For no AI at all, set “Hiss taken out by” to Classic filter. It measures the record's noise and turns down what is mostly
-        noise.</p>
+      <p>Press Removed to hear what was taken out. If you clearly hear music there, choose a gentler strength.</p>
+      <p>The app uses the model only where it passes the app's own measurements. They can be wrong, so listen.</p>
+      <p>For no AI at all, set “Hiss taken out by” to Classic filter.</p>
     </div>
   </div>
 </section>
@@ -642,41 +607,37 @@
     <div class="card">
       <h3>Cleans the sound</h3>
       <ul class="checks">
-        <li>Takes out clicks, crackle, hiss and hum. You can turn each one off.</li>
-        <li>A noisy 78 gets more, a clean transfer hardly anything. It starts gently, and there are five strengths.</li>
-        <li>Corrects speed and pitch (A at 435, 440 or 452 Hz) and evens out a speed that drifts, when the measurement is sure.
-          Otherwise it only suggests it.</li>
+        <li>Reduces clicks, crackle, hiss and hum. You can turn each one off.</li>
+        <li>A noisy 78 gets more, a clean transfer hardly anything. There are five strengths, and it starts gently.</li>
+        <li>Corrects the pitch (A at 435, 440 or 452 Hz) and an uneven speed when it is sure. If not, it only suggests it.</li>
       </ul>
     </div>
     <div class="card">
-      <h3>Keeps your originals</h3>
+      <h3>Lets you decide</h3>
       <ul class="checks">
-        <li>Every copy is a new file, with the original's tags and cover.</li>
         <li>Switch between Before, After and Removed while you listen.</li>
         <li>A green tick means done. An amber mark means listen first, and says why.</li>
-        <li>If it cannot restore a recording without harming it, it writes no copy and says so.</li>
+        <li>Change a setting, and hear it on 30 seconds first.*</li>
+        <li>If you hear a click that was left, press Click Here, and the app tries to take it out.*</li>
       </ul>
+      <p class="fine">* On the Mac, from version 1.0.4.</p>
     </div>
     <div class="card">
       <h3>Runs by itself</h3>
       <ul class="checks">
-        <li>Add files or whole folders. If you quit, the list goes on when you open the app again.</li>
-        <li>The computer stays awake until the list is done.</li>
-        <li>Silence before and after the music is trimmed, to half a second or what you choose.</li>
+        <li>Add files or whole folders. If you quit, it goes on when you open it again.</li>
+        <li>Each copy is a new file with the original's tags and cover, and “(restored)” in its name.</li>
+        <li>Silence before and after the music is trimmed to half a second, or what you choose.</li>
       </ul>
     </div>
   </div>
-  <h3 style="margin-top:44px">On the Mac and on Linux</h3>
+  <h3 style="margin-top:44px">Mac and Linux</h3>
+  <p>Both have the same cleaning, strengths, nine playback curves and leveled copies. This is different:</p>
   <div class="table-card" style="margin-top:12px">
     <table>
       <tr><th>What</th><th>Mac</th><th>Linux</th></tr>
-      <tr><td>Clicks and crackle, hiss, hum and buzz, wrong and uneven speed</td><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
-      <tr><td>Strength and corrections, for the list or one recording</td><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
-      <tr><td>Nine playback curves for 78s and LPs</td><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
-      <tr><td>Before, After, Leveled and Removed, and the spectrum</td><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
-      <tr><td>Leveled copies, and your own settings saved</td><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
-      <tr><td>Mono records restored from both groove walls</td><td><span class="yes">Yes</span></td><td><span class="yes">Yes</span></td></tr>
       <tr><td>A 30-second preview</td><td><span class="yes">Yes</span></td><td>Not yet</td></tr>
+      <tr><td>Try a change, or mend one spot, while you listen</td><td><span class="yes">Yes</span>, from version 1.0.4</td><td>Not yet</td></tr>
       <tr><td>An LP side split into its tracks</td><td><span class="yes">Yes</span></td><td>Not yet</td></tr>
       <tr><td>Recording from a turntable, over USB or Thunderbolt</td><td><span class="yes">Yes</span>, from version 1.0.2</td><td>No</td></tr>
       <tr><td>Reads</td><td>MP3, M4A and AAC, WAV, AIFF, FLAC, CAF</td><td>WAV, FLAC, MP3</td></tr>
@@ -690,12 +651,12 @@
 <section id="leveling">
   <h2>Leveled copies</h2>
   <p class="intro">Some records are very quiet, others very loud. Turn on Leveled copies, and you also get a second copy of each
-    recording, at about the same loudness as the others. <a href="#hear">Hear it above</a>.</p>
+    recording, all at about the same loudness. <a href="#hear">Hear it above</a>.</p>
   <div class="card" style="margin-top:26px">
     <ul class="checks">
-      <li>For a playlist or the car, beside modern music, without adjusting the volume.</li>
+      <li>For a playlist or the car, without touching the volume.</li>
       <li>Leveling goes from 0 to 10 and starts at 5. Higher means less difference between loud and quiet.</li>
-      <li>Tame harshness softens sharp trumpets and sopranos. Loudness… has the target level, the compression and an equalizer.</li>
+      <li>Tame harshness softens sharp trumpets and sopranos. Loudness… sets the target level, the compression and an equalizer.</li>
       <li>It is off until you turn it on. The restored copy is never leveled.</li>
     </ul>
   </div>
@@ -706,13 +667,13 @@
   <h2>Download</h2>
   <div class="grid g3" style="margin-top:28px">
     <div class="card"><h3>Linux, Intel and AMD</h3>
-      <p>Version 1.6, free of charge, with no limit and no account. For most PCs and laptops. About 230 MB.</p>
+      <p>Version 1.6, free of charge, with no limit. For most PCs and laptops. About 230 MB.</p>
       <p><a class="btn primary" href="https://github.com/cmbjorn/shellac-and-vinyl/releases/download/linux-1.6/shellac-and-vinyl-1.6-linux-amd64.tar.gz">Download for Intel and AMD</a></p></div>
     <div class="card"><h3>Linux, ARM</h3>
       <p>The same version for ARM64, also for Linux on a Mac with Apple silicon. About 230 MB.</p>
       <p><a class="btn primary" href="https://github.com/cmbjorn/shellac-and-vinyl/releases/download/linux-1.6/shellac-and-vinyl-1.6-linux-arm64.tar.gz">Download for ARM</a></p></div>
     <div class="card"><h3>Mac, public beta</h3>
-      <p>For Apple silicon and macOS 14.2 or later. Install Apple's free TestFlight app first, then open the link. Purchases in the beta are not charged.</p>
+      <p>For Apple silicon and macOS 14.2 or later. Install Apple's free TestFlight app first, then open the link. You pay nothing in the beta. The App Store version comes later.</p>
       <p><a class="btn primary" href="https://testflight.apple.com/join/UYAvPVcg">Get the beta on TestFlight</a></p></div>
   </div>
   <p class="road-note"><b>On Linux</b> you need a 64-bit desktop with glibc 2.35 or newer (Ubuntu 22.04, Debian 12, Fedora 36 or later). Unpack the file and run <code>./install.sh</code>. The app is free but not open source; the terms are in LICENSE.txt.</p>
@@ -726,70 +687,33 @@
   <h2>Questions</h2>
   <div class="faq" style="margin-top:26px">
     <details>
-      <summary>Does it use AI?</summary>
-      <div><p>Only for hiss, and you can turn it off. No music is added. <a href="#ai">Read more</a>.</p></div>
-    </details>
-    <details>
       <summary>Can it record from my turntable?</summary>
-      <div><p>On the Mac, yes, from version 1.0.2, with a USB turntable or an audio interface. Press Record and put the needle down. It starts and stops by itself and saves the sound untouched, in 24 bits. On Linux you need the recording as a file.</p>
-        <p>You can also use your own equipment, with a phono stage or flat, and choose the playback curve in the app: RIAA or one of eight older ones. If a file says which curve it was transferred with, as the Great 78 Project's do, it is not equalized twice.</p></div>
-    </details>
-    <details>
-      <summary>Which files does it read and write?</summary>
-      <div><p><strong>Mac:</strong> reads MP3, M4A, AAC, WAV, AIFF, FLAC and CAF. Writes 24-bit Apple Lossless, or FLAC, WAV, AIFF or MP3 if you prefer.</p>
-        <p><strong>Linux:</strong> reads WAV, FLAC and MP3. Writes 24-bit FLAC, or MP3 for an MP3.</p>
-        <p>The copy has the original's name with “(restored)” added.</p></div>
+      <div><p>On the Mac, yes, from version 1.0.2, with a USB turntable or an audio interface. Press Record and put the needle down. It starts and stops by itself. This is new and little tested, so listen to the recording before you put the record away. On Linux you need the recording as a file.</p>
+        <p>If you record flat, without a phono stage, choose the playback curve in the app: RIAA or one of eight older ones. A file that says which curve it was made with is not equalized twice.</p></div>
     </details>
     <details>
       <summary>Will it dull the music?</summary>
-      <div><p>It starts gently. Some very faint treble always goes with the hiss, and the app measures how much. If it is unsure, it marks the copy and shows you where to listen. If even the gentlest setting would harm the music, it writes no copy.</p></div>
+      <div><p>Some very faint treble always goes with the hiss, and the app measures how much. If it is unsure, it marks the copy and shows you where to listen. If even the gentlest setting would harm the music, it writes no copy.</p></div>
     </details>
     <details>
       <summary>How long does it take?</summary>
-      <div><p>One to two minutes for one side of a 78 on a Mac with Apple silicon. On Linux about one minute with the classic filter and about four where the trained model is used, depending on the computer. There the model can also use the graphics card (beta).</p></div>
+      <div><p>On a Mac, one to two minutes for one side of a 78. On Linux, about one minute with the classic filter and about four with the trained model, depending on the computer. On Linux the model can also use the graphics card (beta).</p></div>
     </details>
     <details>
       <summary>Does it need the internet?</summary>
-      <div><p>No. Nothing is uploaded, and there is no account. On the Mac, only the App Store's check of your purchase uses the network.</p></div>
+      <div><p>No. Nothing is uploaded, and there is no account. The one exception is the App Store's check of your purchase on the Mac.</p></div>
     </details>
     <details>
       <summary>Is the Linux version the same?</summary>
-      <div><p>The restoration is the same. <a href="#get">The table</a> shows what only the Mac has. With less than about 4 GB of free memory (7 GB on Intel and AMD) it uses the classic filter, and says so. The Intel and AMD version is less tested, so <a href="mailto:christianmb@gmail.com?subject=Shellac%20%26%20Vinyl%20on%20Linux">write to me</a> if something does not work.</p></div>
+      <div><p>Almost. <a href="#get">The table</a> shows the difference. The trained model needs about 4 GB of free memory (7 GB on Intel and AMD). With less, the app uses the classic filter, and says so. The Intel and AMD version is less tested, so <a href="mailto:christianmb@gmail.com?subject=Shellac%20%26%20Vinyl%20on%20Linux">write to me</a> if something does not work.</p></div>
     </details>
   </div>
-</section>
-
-<!-- Roadmap -->
-<section id="roadmap">
-  <h2>What's next</h2>
-  <div class="road" style="margin-top:26px">
-    <div class="step now">
-      <p class="when">Now</p>
-      <ul>
-        <li><b>Linux, version 1.6</b><span><a href="#getit">Free to download</a>.</span></li>
-        <li><b>Mac beta</b><span>Open to everyone <a href="https://testflight.apple.com/join/UYAvPVcg">on TestFlight</a>.</span></li>
-      </ul>
-    </div>
-    <div class="step">
-      <p class="when">Next</p>
-      <ul>
-        <li><b>Changes from your feedback</b><span>What users hear in their own records decides what is improved.</span></li>
-      </ul>
-    </div>
-    <div class="step">
-      <p class="when">Then</p>
-      <ul>
-        <li><b>The App Store</b><span>The Mac version for sale, with the first 300 recordings free.</span></li>
-      </ul>
-    </div>
-  </div>
-  <p class="road-note">Updated December 2026. Is something missing? <a href="mailto:christianmb@gmail.com?subject=Shellac%20%26%20Vinyl%3A%20a%20wish">Write to me</a>.</p>
 </section>
 
 <div class="closing" id="contact">
   <h2>Try it on your own records</h2>
   <p>Shellac &amp; Vinyl is made by Christian Melby Bjørn, who also makes Swing &amp; Sweet for swing and blues DJs and
-    Tanda &amp; Tone for tango DJs. Write to me with questions, or to tell me what you hear.</p>
+    Tanda &amp; Tone for tango DJs. Write to me with questions, or tell me what you hear.</p>
   <div class="buttons">
     <a class="btn primary" href="https://testflight.apple.com/join/UYAvPVcg">Get the Mac beta on TestFlight</a>
     <a class="btn ghost" href="mailto:christianmb@gmail.com?subject=Shellac%20%26%20Vinyl">Get in touch</a>

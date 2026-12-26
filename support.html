@@ -383,7 +383,7 @@
   <div class="wrap">
     <p class="eyebrow">Support and guide</p>
     <h1>Restoring your worn records</h1>
-    <p class="sub">Shellac &amp; Vinyl reduces the clicks, crackle and hiss in recordings you already have, and writes each one as a new file. This page shows how to start, what the marks on the list mean and what each setting does.</p>
+    <p class="sub">How to start, what the marks on the list mean, and what each setting does.</p>
     <div class="buttons">
       <a class="btn primary" href="mailto:christianmb@gmail.com?subject=Shellac%20%26%20Vinyl">Email support</a>
       <a class="btn ghost" href="#start">Getting started</a>
@@ -403,31 +403,27 @@
 <!-- Getting started -->
 <section id="start">
   <p class="kicker">Getting started</p>
-  <h2>Three steps, then leave it to run</h2>
-  <p class="intro">You need your recordings as files on your computer, or, on the Mac from version 1.0.2, a
-    turntable to <a href="#record">record them from</a>. Recorded flat, or through a phono stage? Recorded through and Playback curve,
-    under <a href="#settings">the list's settings</a>, put the record's playback curve on the restored copy. A whole LP
-    side can be added as one file: on the Mac the app finds the gaps between its tracks, and Split into Tracks… on its
-    row restores each track on its own.</p>
+  <h2>Three steps</h2>
+  <p class="intro">You need your recordings as files. On the Mac you can also <a href="#record">record them from a turntable</a>,
+    from version 1.0.2.</p>
   <div class="grid g3 steps3">
-    <div class="card"><h3>Choose the output folder</h3><p>Press the folder button at the top of the window and choose
-      where the restored copies should go. Do this before you press Start.</p></div>
-    <div class="card"><h3>Add your recordings</h3><p>Press <strong>Add Files…</strong> (⌘O on the Mac) and select files or whole
-      folders, or drop them on the window. A folder brings every recording inside it, subfolders included. On the Mac you can also drop them on the app's icon in the Dock, or choose Open With in the Finder.</p></div>
-    <div class="card"><h3>Press Start</h3><p>The recordings are restored one after the other. You can add more while
-      it works. The line at the bottom says what is happening and about how long is left. When the last one is done the
-      list stops, so recordings added after that wait for Start.</p></div>
+    <div class="card"><h3>Choose the output folder</h3><p>Press the folder button at the top of the window and choose where the copies should go.</p></div>
+    <div class="card"><h3>Add your recordings</h3><p>Press <strong>Add Files…</strong>, or drop files and folders on the window. Subfolders are read too.</p></div>
+    <div class="card"><h3>Press Start</h3><p>The recordings are restored one after the other. The line at the bottom says how long is left. You can add more
+        while it works. If the list has finished, press Start again.</p></div>
   </div>
   <figure class="shot">
     <img src="images/workshop-restore.jpg" width="760" height="639" alt="The Shellac &amp; Vinyl window with the settings at the top and the list of recordings below">
-    <figcaption>The settings are at the top (here with Leveled copies turned on), the list of recordings below, and the
-      status line at the bottom. The pictures are of the Mac's window, with example recordings. Each row says what was done to that recording, such as a corrected speed.</figcaption>
+    <figcaption>The Mac's window, with example recordings. Each row says what was done to that recording.</figcaption>
   </figure>
   <div class="note" style="margin-top:32px">
-    <p><strong>Where the copies are.</strong> Each restored recording is written into your output folder as
-      “name (restored)”, an .m4a file on the Mac (or the type you chose under Save copies as) and a .flac or .mp3 file on Linux. The silence or empty groove before
-      and after the music is trimmed automatically, to half a second unless you change <strong>Silence kept at the
-      ends</strong>. With Leveled copies on, the leveled copies, at an even level, are in a folder called <strong>Leveled</strong> beside them. Your originals are where they were, unchanged.</p>
+    <p><strong>Where the copies are.</strong> In your output folder, with “(restored)” in the name: .m4a on the Mac unless you choose
+      another kind, .flac or .mp3 on Linux. Leveled copies are in a folder called <strong>Leveled</strong> beside them. Your originals are
+      unchanged.</p>
+  </div>
+  <div class="note" style="margin-top:16px">
+    <p><strong>A whole LP side in one file?</strong> On the Mac, press <strong>Split into Tracks…</strong> on its row. The app finds the gaps, and each
+      track gets its own copy.</p>
   </div>
 </section>
 
@@ -435,58 +431,53 @@
 <section id="list">
   <p class="kicker">The list</p>
   <h2>What the marks mean</h2>
-  <p class="intro">Every recording ends with one of three marks. While one is being worked on, its row shows how far it
-    has come.</p>
+  <p class="intro">Every recording ends with one of three marks.</p>
   <div class="table-card">
     <table>
       <tr><th>Mark</th><th>What it means</th><th>What to do</th></tr>
       <tr><td><span class="mark" style="background:#34c759"></span>Restored</td>
         <td>The copy is written.</td><td>Nothing. Play it.</td></tr>
       <tr><td><span class="mark" style="background:#ff9f0a"></span>Restored: listen before you play it</td>
-        <td>The copy is written, but something should be heard first. The row says what, for example that the quietest
-          part kept more surface noise than intended.</td>
-        <td>Press the row's play key: it starts at the part it names. Switch between Before and After, and keep the
-          original if you prefer it.</td></tr>
+        <td>The copy is written, but listen to it first. The row says why, for example that some surface noise is left.</td>
+        <td>Press the row's play key. It starts at that part. Compare Before and After, and keep the one you prefer.</td></tr>
       <tr><td><span class="mark" style="background:#8e8e93"></span>Left as it is</td>
         <td>Even the gentlest treatment would harm the music, so nothing is written.</td>
-        <td>Nothing. The recording is better left as it is.</td></tr>
+        <td>Nothing.</td></tr>
     </table>
   </div>
   <div class="card" style="margin-top:28px">
     <h3>Hearing before and after</h3>
-    <p>A restored recording has a <strong>play key</strong> at the right of its row. Press it and the restored copy
-      plays on your computer, with a bar under the row (on the Mac, click the recording's title to open the bar without playing): <strong>Before</strong> is the original, <strong>After</strong> the
-      restored copy, <strong>Leveled</strong> is there when a leveled copy was written, and <strong>Removed</strong> plays
-      what was taken out: it should be clicks, crackle and hiss, not the music. Switching keeps the place,
-      so you hear the same bar of music both ways, and Before plays at the copy's loudness, so the difference you hear is what was removed. A recording with an amber mark starts just before the part its reason is about; a green one where
-      the music starts. Click the line to hear another place. Space pauses, Esc stops, and the list continues restoring while you listen. If you hear music in Removed, or clicks and hiss left in After, press <strong>−</strong> on its row to take out less, or <strong>+</strong> to take out more: the recording goes back into the list and its new copy replaces the old one; the original never changes. Right-click the row, then <strong>Strength</strong>, for the same.</p>
+    <p>Press the <strong>play key</strong> on a restored row. A bar opens under it: <strong>Before</strong> is the original,
+      <strong>After</strong> the restored copy, <strong>Leveled</strong> the leveled copy if you have one, and <strong>Removed</strong> what was taken out.
+      The place in the music stays when you switch. Click the line to hear another place. Space pauses, Esc stops.</p>
+    <p>If you hear music in Removed, press <strong>−</strong> to take out less. If you hear clicks and hiss in After, press <strong>+</strong> to take
+      out more. The recording is restored again, and the new copy replaces the old one.</p>
+    <p>On the Mac, from version 1.0.4, you hear the change on 30 seconds first. <strong>Use It</strong> restores the whole recording that way,
+      <strong>Drop</strong> forgets it.</p>
+    <p>Also on the Mac, from version 1.0.4: if you hear a click that was left, press <strong>Click Here</strong> just after it. If a little music went
+      with a click, press <strong>Too Much Here</strong>. The app looks for the spot, mends it and plays it, and you choose whether to keep it. It does not
+      always find it. Scratches longer than 0.02 seconds stay.</p>
   </div>
   <figure class="shot">
     <img src="images/workshop-listen-restore.jpg" width="760" height="639" loading="lazy" alt="One recording playing, with Before, After, Leveled and Removed under its row, and its shape with what was taken out in red">
   </figure>
   <div class="card" style="margin-top:28px">
     <h3>A preview first</h3>
-    <p>On the Mac, <strong>Preview</strong> on a row restores 30 seconds from the middle of the music, so you can hear what
-      the restoration takes out before the whole recording is done. Change a setting and preview again. Pause the list first if it is running.</p>
+    <p>On the Mac, <strong>Preview</strong> on a row restores 30 seconds from the middle of the music. Pause the list first if it is running.</p>
   </div>
   <div class="card" style="margin-top:28px">
     <h3>Seeing what was taken out</h3>
-    <p>The <strong>spectrum key</strong> on a restored row (the waveform with a magnifying glass, beside the play key)
-      shows the recording before and after. <strong>Spectrum</strong> draws the two over each other, so you see where the
-      hiss and the surface came down and that the music stayed where it was; the line under it gives the average change
-      in a few bands. <strong>Spectrogram</strong> shows the whole recording over time; click it to hear that place.</p>
+    <p>The <strong>spectrum key</strong> on a restored row (the waveform with a magnifying glass) shows the recording before and after.
+      Where the two curves lie together, nothing was taken out. The gap between them is what was taken out. <strong>Spectrogram</strong> shows the whole recording over
+      time. Click it to hear that place.</p>
   </div>
   <figure class="shot">
     <img src="images/workshop-spectrum-restore.jpg" width="760" height="460" loading="lazy" alt="The spectrum of one recording before and after: the music the same, the hiss above 4 kHz lower">
   </figure>
   <div class="grid g2" style="margin-top:28px">
-    <div class="card"><h3>Removing recordings from the list</h3><p>Right-click a recording for <strong>Remove from the
-      List</strong>, or <strong>Remove All from This Folder</strong> for a folder added by mistake. <strong>Clear
-      Done</strong> removes the ones that are done, and <strong>Remove All…</strong> empties the list. Files
-      already written stay where they are.</p></div>
-    <div class="card"><h3>After you quit, or after a crash</h3><p>Closing the window quits the app. The list is saved
-      as it goes: open the app again and it continues. A recording that was in the middle starts again from its
-      beginning; the finished ones stay finished.</p></div>
+    <div class="card"><h3>Removing recordings from the list</h3><p>Right-click a recording and choose <strong>Remove from the List</strong>. <strong>Clear Done</strong> removes the
+      finished ones, and <strong>Remove All…</strong> empties the list. The copies stay where they are.</p></div>
+    <div class="card"><h3>After you quit, or after a crash</h3><p>The list is saved. Open the app again and it goes on. A recording that was in the middle starts again.</p></div>
   </div>
 </section>
 
@@ -495,106 +486,69 @@
   <p class="kicker">Recording, on the Mac from version 1.0.2</p>
   <h2>From your turntable to the list</h2>
   <p class="intro">You need a turntable with USB, or one with a phono stage into an audio interface (USB or Thunderbolt). Press
-    <strong>Record…</strong> (⌘R), then <strong>Record</strong>, and put the needle down. The recording starts and stops by
-    itself, and the app waits for the next side.</p>
+    <strong>Record…</strong> (⌘R), then <strong>Record</strong>, and put the needle down. It starts and stops by itself, and waits for the next
+    side.</p>
   <div class="grid g2">
-    <div class="card"><h3>Why does it ask for the microphone?</h3><p>macOS calls every audio input a microphone, also a
-      turntable. It asks once, the first time you press Record. If you answered no, turn on Shellac &amp; Vinyl in System
+    <div class="card"><h3>Why does it ask for the microphone?</h3><p>macOS calls every audio input a microphone. If you answered no, turn on Shellac &amp; Vinyl in System
       Settings → Privacy &amp; Security → Microphone.</p></div>
     <div class="card"><h3>My turntable is not in the list</h3><p>Check the cable, and that the interface is switched on: it
       appears by itself. The Mac's own microphone and Bluetooth are not offered.</p></div>
-    <div class="card"><h3>It says Too loud</h3><p>The peaks were cut off, and that cannot be repaired. Turn the level down on
-      the turntable or the interface and record the side again. A little too low does far less harm.</p></div>
+    <div class="card"><h3>It says Too loud</h3><p>The peaks were cut off, and that cannot be repaired. Turn the level down on the turntable or the interface and record the side
+      again.</p></div>
     <div class="card"><h3>It stopped too early, or not at all</h3><p>Press <strong>Keep Recording</strong> while it counts down,
       and the side goes on until you press <strong>Stop</strong>. <strong>Start Now</strong> starts without waiting for the needle.</p></div>
   </div>
   <p class="fine" style="margin-top:22px">The sides are 24-bit FLAC files in <em>Recordings</em>, in the folder you chose for the copies. The app never changes or
-    deletes them, and recording costs none of the free recordings.</p>
+    deletes them.</p>
 </section>
 
 <!-- Settings -->
 <section id="settings">
   <p class="kicker">Settings</p>
   <h2>What each setting does</h2>
-  <p class="intro">You can leave all of them as they are. A change applies to the recordings you start from then on; a
-    recording that has already started keeps the settings it started with.</p>
+  <p class="intro">You can leave them all as they are. A change applies to the recordings started after it.</p>
   <div class="table-card">
     <table>
       <tr><th>Setting</th><th>What it does</th></tr>
-      <tr><td>Restored files go to</td><td>The folder the restored copies are written into. Choose one of your music
-        folders if you want to see them in your music app at once.</td></tr>
-      <tr><td>Silence kept at the ends</td><td>The silence or empty groove before and after the music is trimmed automatically.
-        This sets how much each copy keeps: half a second unless you change it, from None to 5 seconds, or All for the recording's whole length. The music
-        itself is never cut.</td></tr>
-      <tr><td>Save copies as</td><td>The kind of file the copies are written as. <strong>ALAC</strong> (Apple Lossless, .m4a),
-        the default, and <strong>FLAC</strong> keep every detail and the original's tags; <strong>WAV</strong> and
-        <strong>AIFF</strong> do too, uncompressed; <strong>MP3</strong> is far smaller, for listening copies more than for
-        keeping. <strong>Sample rate</strong>, in the same menu, keeps each original's rate (As the Original) or writes
-        them all at one, from 44.1 to 192&nbsp;kHz. On Linux the copies are FLAC or MP3.</td></tr>
-      <tr><td>Settings</td><td>Sets every setting at once. <strong>Recommended</strong>, where a new list starts, has the
-        values recommended for most records; <strong>Leave as transferred</strong> takes nothing out and corrects nothing,
-        and only trims the ends. <strong>Save These Settings…</strong> keeps yours under a name of your own, to choose
-        again later; the pop-up says <strong>Custom</strong> when you have changed one yourself. No setting changes the
-        transfer's facts below. Recordings already restored keep their copies.</td></tr>
-      <tr><td>Recorded through</td><td>Whether your records were recorded through a phono stage or a USB turntable, as
-        most are, or flat, without one. The app asks it the first time it starts (on the Mac for now); it decides how a
-        playback curve is put on.</td></tr>
-      <tr><td>Mono record transferred in stereo</td><td><strong>Auto</strong> restores the two walls of a mono record's
-        groove together. Where the walls are in opposite phase (a vertical cut) the copy is made from the difference,
-        and where one wall is far under the other it is left out; the recording's row says which, and a stereo
-        recording stays in stereo. <strong>Make mono</strong> restores both walls as one for every recording;
-        <strong>Keep as stereo</strong> keeps both channels as they came. Right-click a recording, <strong>Groove
-        Walls</strong>, to choose for that one. On Linux it is chosen that way alone for now.</td></tr>
-      <tr><td>Playback curve</td><td>The curve an old record was cut for. <strong>As Transferred</strong>, the default,
-        leaves the sound as it came, which is right for transfers that are equalized already, such as the Great 78
-        Project's. Choose one of nine 78 and early LP curves to put it on the restored copy. A file that says what it was
-        equalized with is never equalized twice. A label's curve is set per recording: right-click it,
-        <strong>Playback Curve</strong>.</td></tr>
-      <tr><td>Wrong speed</td><td>Many 78s were transferred at the wrong speed, so they sound a little too low and too
-        slow, or too high and too fast. Shellac &amp; Vinyl measures the pitch of the notes. <strong>Fix where
-        sure</strong>, the default, writes the copy at the right speed where the notes agree clearly, and the row says so
-        (speed +1.8&nbsp;%); where they only partly agree, the row says it was found and not corrected.
-        <strong>Fix all found</strong> corrects those too, <strong>Off</strong> none. Right-click a recording,
-        <strong>Speed</strong>, to choose for that one.</td></tr>
-      <tr><td>Tune A to</td><td>The pitch the speed brings the music to. <strong>Auto</strong>, the default, puts A at
-        440&nbsp;Hz where the notes clearly lie outside the bands of the time. Choose 435, 440 or 452 for recordings you
-        know follow it, and right-click a recording, <strong>Pitch</strong>, to give it its own. Where the speed puts the
-        disc near 80&nbsp;rpm, the recording's row says it was probably recorded at that speed.</td></tr>
-      <tr><td>Uneven speed</td><td>Where the speed drifts through a side, or swings once a turn because the disc's hole
-        is off centre (drift and wow), a sure measurement is evened out. One that is not sure is left, and the row says
-        so; right-click it, <strong>Uneven Speed</strong>, <strong>Correct</strong> to even it out, and it is restored
-        again.</td></tr>
-      <tr><td>Clicks and crackle</td><td>On from the start. Off leaves every click as it is and takes out the hiss alone,
-        for a collector who wants the surface kept. Its <strong>Method</strong>, under it, says how a click is told from a
-        cymbal, a plucked string or a trumpet's attack, so the music's attacks are not dulled: <strong>Compare the groove
-        walls</strong>, the default, for a mono record transferred in stereo; <strong>Learn from the lead-in</strong>,
-        from the record's own clicks before the music; <strong>Repair every click</strong> repairs all it finds. On the
-        Mac for now.</td></tr>
-      <tr><td>Hiss and surface noise</td><td>On from the start. <strong>Hiss taken out by</strong>, under it, says how:
-        <strong>Auto</strong> chooses the better of two ways for each recording, so you do not need to listen to decide;
-        <strong>Classic filter</strong> or <strong>Trained model</strong> uses that one for every recording. It is the
-        hiss's alone: the clicks and the hum are the same whichever it is. Right-click a recording to give it its
-        own.</td></tr>
-      <tr><td>Hum and buzz</td><td>Where a steady 50 or 60&nbsp;Hz tone (a mains hum, or a buzz with many tones above
-        it) is clear, it is taken out. One that is not clear is left, and the row says it was found and not taken out;
-        right-click it, <strong>Hum</strong>, <strong>Take Out</strong> to remove it, and it is restored again.
-        <strong>50&nbsp;Hz</strong> and <strong>60&nbsp;Hz</strong> name the pitch yourself.</td></tr>
-      <tr><td>This recording</td><td>Under a recording you listen to, the same switches apply to that recording alone,
-        and it is restored again.</td></tr>
-      <tr><td>Leveled copies</td><td>Off from the start. On: each restored recording also gets a second copy in the
-        Leveled folder, at an even, comfortable level. It takes twice the disk space and a little
-        longer. The restored copy is written either way, and is never leveled.</td></tr>
-      <tr><td>Leveling</td><td>For the leveled copies only. How firmly they are leveled: a low number keeps more of
-        the difference between loud and quiet recordings, a high number evens them out.</td></tr>
-      <tr><td>Tame harshness</td><td>For the leveled copies only. On softens the harsh peaks of trumpets, sopranos and the
-        top of an old disc.</td></tr>
-      <tr><td>Loudness…</td><td>The <strong>Loudness…</strong> key beside Leveled copies opens the
-        target loudness, the ceiling for the peaks, the compressor's ratio, threshold and speed, and a nine-band Graphic
-        EQ, each within its limits. <strong>Reset</strong> puts everything back to the usual copy, which is also what
-        you get when nothing is set. A recording that has started keeps what it started with.</td></tr>
-      <tr><td>Turbo</td><td>Restores several recordings at once, for a long list when you are not using the computer for
-        anything else. The fan may run, and music playing in another app may stutter. It is off again the next time
-        you open the app.</td></tr>
+      <tr><td>Restored files go to</td><td>The folder for the copies.</td></tr>
+      <tr><td>Silence kept at the ends</td><td>How much silence each copy keeps before and after the music: half a second, unless you choose another length or All. The music is never cut.</td></tr>
+      <tr><td>Save copies as</td><td>The kind of file. <strong>ALAC</strong> (Apple Lossless), the default, and <strong>FLAC</strong> keep every detail. <strong>WAV</strong> and
+        <strong>AIFF</strong> do too, in larger files. <strong>MP3</strong> is much smaller, for listening. <strong>Sample rate</strong> is as the
+        original unless you choose one. On Linux the copies are FLAC or MP3.</td></tr>
+      <tr><td>Settings</td><td>All settings at once. <strong>Recommended</strong> suits most records. <strong>Leave as transferred</strong> only trims the ends.
+        <strong>Save These Settings…</strong> keeps your own under a name.</td></tr>
+      <tr><td>Recorded through</td><td>How your records were recorded: through a phono stage or a USB turntable, as most are, or flat. On the Mac the app asks the first time
+        it starts. It decides how a playback curve is put on.</td></tr>
+      <tr><td>Mono record transferred in stereo</td><td><strong>Auto</strong> uses both walls of a mono record's groove and keeps stereo records in stereo. <strong>Make mono</strong> makes every copy mono, and
+        <strong>Keep as stereo</strong> keeps both channels as they are. For one recording, right-click it and choose <strong>Groove
+        Walls</strong>. On Linux that is the only way for now.</td></tr>
+      <tr><td>Playback curve</td><td>The curve an old record was cut for. <strong>As Transferred</strong>, the default, changes nothing, and is right for transfers that are
+        equalized already. For a flat transfer, choose one of nine curves. A file that says how it was equalized is not equalized twice.
+        For one recording, right-click it and choose <strong>Playback Curve</strong>.</td></tr>
+      <tr><td>Wrong speed</td><td>Many 78s were transferred too slow or too fast. The app measures the pitch of the notes. <strong>Fix where sure</strong>, the default,
+        corrects the copy only when the notes agree clearly. <strong>Fix all found</strong> corrects the less sure ones too, <strong>Off</strong>
+        none. For one recording, right-click it and choose <strong>Speed</strong>.</td></tr>
+      <tr><td>Tune A to</td><td>The pitch a corrected copy gets. <strong>Auto</strong>, the default, is 440&nbsp;Hz, and only where the pitch is clearly outside what was used at the
+        time. You can choose 435, 440 or 452 instead. For one recording, right-click it and choose <strong>Pitch</strong>.</td></tr>
+      <tr><td>Uneven speed</td><td>Evens out a speed that drifts, or swings with each turn because the hole is off centre. If the app is not sure, it leaves it and
+        says so on the row. To even it out anyway, right-click and choose <strong>Uneven Speed</strong>, <strong>Correct</strong>.</td></tr>
+      <tr><td>Clicks and crackle</td><td>Turn it off to keep every click. <strong>Method</strong> is how the app tells a click from a cymbal or a trumpet's attack.
+        <strong>Compare the groove walls</strong>, the default, is for mono records transferred in stereo. <strong>Learn from the lead-in</strong>
+        learns the record's own clicks from the groove before the music. <strong>Repair every click</strong> repairs all it finds. Method is on the Mac
+        for now.</td></tr>
+      <tr><td>Hiss and surface noise</td><td><strong>Hiss taken out by</strong> has three choices. <strong>Auto</strong> picks the better way for each recording.
+        <strong>Classic filter</strong> or <strong>Trained model</strong> uses that one for all. For one recording, right-click it.</td></tr>
+      <tr><td>Hum and buzz</td><td>Takes out a steady 50 or 60&nbsp;Hz hum when it is clear. If it is not clear, the row says so. To take it out anyway, right-click and
+        choose <strong>Hum</strong>, <strong>Take Out</strong>. You can also choose 50 or 60&nbsp;Hz yourself.</td></tr>
+      <tr><td>This recording</td><td>The same switches under a recording you listen to, for that recording alone.</td></tr>
+      <tr><td>Leveled copies</td><td>Off from the start. Turn it on, and each recording also gets a second copy at an even level, in the folder Leveled. The restored
+        copy is never leveled.</td></tr>
+      <tr><td>Leveling</td><td>How even the leveled copies are. A low number keeps more of the difference between loud and quiet.</td></tr>
+      <tr><td>Tame harshness</td><td>Softens sharp trumpets and sopranos in the leveled copies.</td></tr>
+      <tr><td>Loudness…</td><td>For the leveled copies: target loudness, peak ceiling, compressor and a nine-band equalizer. <strong>Reset</strong> puts it all
+        back.</td></tr>
+      <tr><td>Turbo</td><td>Restores several recordings at once. Use it when you do not need the computer for anything else: music in other apps may stutter. It is off
+        again the next time you open the app.</td></tr>
     </table>
   </div>
 </section>
@@ -603,33 +557,28 @@
 <section id="linux">
   <p class="kicker">Linux</p>
   <h2>Installing on Linux, and using it from a terminal</h2>
-  <p class="intro">The Linux version has the same window, the same marks and the same restoration. It is free of
-    charge and has no limit on the number of recordings. <a href="./#getit">Download it here</a>.</p>
+  <p class="intro">The Linux version has the same window and the same marks. It is free, with no limit on the number of recordings.
+    <a href="./#getit">Download it here</a>.</p>
   <div class="grid g2" style="margin-top:26px">
-    <div class="card"><h3>Installing and removing</h3><p>Unpack the downloaded file and run <code>./install.sh</code>
-      in its folder. It installs for your user only and asks for no password: Shellac &amp; Vinyl appears in your
-      desktop's menu. <code>./shellac-and-vinyl</code> in the same folder starts it without installing.
-      <code>uninstall.sh</code>, in <code>~/.local/opt/shellac-and-vinyl</code>, removes it again; your list and
-      settings stay in <code>~/.local/share/Shellac &amp; Vinyl/</code> until you delete that folder.</p></div>
-    <div class="card"><h3>What is different from the Mac</h3><p>It reads WAV, FLAC and MP3, and writes FLAC, or MP3 for an MP3 (V0, or a constant 320 kbps if you choose). Not on Linux yet: Preview, Split into Tracks,
-      the kind of file and the sample rate under Save copies as, the clicks' Method, and recording from a turntable. Writing MP3 copies needs
-      LAME on your system (<code>libmp3lame0</code> on Debian and Ubuntu); hearing before and after needs PulseAudio
-      or PipeWire, which a desktop has. The trained model needs about 4 GB of memory free for a recording (about
-      7 GB on Intel and AMD processors); with less, the recording is restored with the classic filter and its row says so.</p></div>
+    <div class="card"><h3>Installing and removing</h3><p>Unpack the file and run <code>./install.sh</code> in its folder. It installs for your user only, without a password, and puts
+      Shellac &amp; Vinyl in your desktop's menu. <code>./shellac-and-vinyl</code> starts it without installing.
+      <code>uninstall.sh</code>, in <code>~/.local/opt/shellac-and-vinyl</code>, removes it. Your list and settings stay in
+      <code>~/.local/share/Shellac &amp; Vinyl/</code> until you delete that folder.</p></div>
+    <div class="card"><h3>What is different from the Mac</h3><p>It reads WAV, FLAC and MP3, and writes FLAC, or MP3 for an MP3. Not on Linux yet: Preview, trying a change or mending one spot while
+      you listen, Split into Tracks, other kinds of file and sample rates, the clicks' Method, and recording from a turntable.</p>
+      <p>To write MP3 it needs LAME (<code>libmp3lame0</code> on Debian and Ubuntu). To play it needs PulseAudio or PipeWire. The trained
+      model needs about 4 GB of free memory (7 GB on Intel and AMD). With less, the classic filter is used, and the row says so.</p></div>
   </div>
   <div class="card" style="margin-top:20px">
     <h3>From a terminal</h3>
-    <p>The package includes <code>swingctl</code>: the app's restoration without the window, with the same list,
-      settings and verdicts. It is in the package's <code>bin</code> folder, and among your commands after
+    <p><code>swingctl</code> is the app without the window. It is in the package's <code>bin</code> folder, and among your commands after
       <code>install.sh</code> (when <code>~/.local/bin</code> is on your PATH).</p>
     <pre><code>swingctl restore side-a.flac side-b.flac --to Restored</code></pre>
-    <p>Recordings and whole folders are queued and restored into the folder after <code>--to</code>, with one line
-      for each as it gets its verdict. <code>--method classical</code> or <code>--method ml</code> chooses the
-      denoise, and <code>--finish</code> writes leveled copies too (in a folder <em>Leveled</em>). The command ends with 0 when every recording was
-      restored or left as it is, and with 1 when one could not be restored. <code>swingctl --help</code> lists the
-      rest.</p>
-    <p>Do not run it while the app is open: the two share one list. To control the open app instead, add
-      <code>--attach</code>: <code>swingctl --attach do workshop start</code> presses Start in the window.</p>
+    <p>Give it recordings or whole folders. It prints one line for each when it is done. <code>--method classical</code> or
+      <code>--method ml</code> chooses how hiss is taken out, and <code>--finish</code> writes leveled copies too. It ends with 1 if a
+      recording could not be restored, otherwise 0. <code>swingctl --help</code> lists the rest.</p>
+    <p>Do not run it while the app is open: they share one list. To control the open app, add <code>--attach</code>:
+      <code>swingctl --attach do workshop start</code> presses Start in the window.</p>
   </div>
 </section>
 
@@ -640,51 +589,43 @@
   <div class="faq" style="margin-top:26px">
     <details>
       <summary>A recording got an amber mark. What now?</summary>
-      <div><p>The copy is written and may be fine. The row says what to listen for. Press its play key: it starts at that
-        part, and Before and After switch between the original and the copy at the same place. Keep the one you
-        prefer. The original is unchanged either way.</p></div>
+      <div><p>The copy is written and may be fine. Press its play key: it starts at the part the row names. Compare Before and After, and keep the one
+      you prefer.</p></div>
     </details>
     <details>
       <summary>A recording was left as it is</summary>
-      <div><p>That is a verdict, not an error: the recording is clean enough, or delicate enough, that removing anything would do more harm than good. Nothing is written, and the original is as it was. A red cross with
-        <b>Not restored</b> is something else: the file could not be read, or the copy could not be written, and the row
-        says which.</p></div>
+      <div><p>Taking anything out would have harmed it, so no copy was written. <b>Not restored</b>, with a red cross, is something else: the file
+      could not be read, or the copy could not be written. The row says which.</p></div>
     </details>
     <details>
       <summary>A restored copy is shorter than the original</summary>
-      <div><p>The silence or empty groove before and after the music is trimmed automatically; the music itself is
-        never cut. Set <strong>Silence kept at the ends</strong> to <strong>All</strong> to keep the recording's whole length.</p></div>
+      <div><p>The silence before and after the music is trimmed. Set <strong>Silence kept at the ends</strong> to <strong>All</strong> to keep
+      it.</p></div>
     </details>
     <details>
       <summary>The copies do not show up in my music app</summary>
-      <div><p>They are ordinary files in the output folder. Choose one of your music folders as the output folder, or
-        add the output folder (or the Leveled folder) to your music app.</p></div>
+      <div><p>Add the output folder to your music app, or choose one of your music folders as the output folder.</p></div>
     </details>
     <details>
       <summary>Music in another app stutters while it works</summary>
-      <div><p>Turn Turbo off. Turbo uses the whole computer and is meant for when you are not listening to anything.</p></div>
+      <div><p>Turn Turbo off. It uses the whole computer.</p></div>
     </details>
     <details>
       <summary>Which files can I add?</summary>
-      <div><p>On the Mac: MP3, M4A and AAC, WAV, AIFF, FLAC, CAF, MP4 and M4B. The copies are 24-bit Apple Lossless
-        (.m4a), or FLAC, WAV, AIFF or MP3 if you choose one under Save copies as; Sample rate there sets the copies' rate
-        (As the Original by default; an MP3 holds 44.1 and 48 kHz). On Linux: WAV, FLAC and MP3. A FLAC or a WAV comes back as
-        24-bit FLAC, an MP3 as MP3 (V0, or 320 kbps if you choose). The original's tags are kept in every case.</p></div>
+      <div><p>On the Mac: MP3, M4A and AAC, WAV, AIFF, FLAC, CAF, MP4 and M4B. On Linux: WAV, FLAC and MP3. The original's tags are kept.</p></div>
     </details>
     <details>
       <summary>Can I undo a restoration?</summary>
-      <div><p>There is nothing to undo: the original was never changed. Delete the restored and leveled copies if you do not want them.</p></div>
+      <div><p>Yes, delete the copies. The original was never changed.</p></div>
     </details>
     <details>
       <summary>Does Shellac &amp; Vinyl upload my recordings?</summary>
-      <div><p>No. Everything happens on your computer and nothing is sent anywhere. See the
-        <a href="privacy.html">privacy policy</a>.</p></div>
+      <div><p>No. Everything happens on your computer. See the <a href="privacy.html">privacy policy</a>.</p></div>
     </details>
     <details>
       <summary>Something looks wrong. What should I send?</summary>
-      <div><p>On the Mac, choose <strong>Tools → Show Logs in Finder</strong> and send the folder it opens with your
-        question. On Linux, send the folder <code>~/.local/share/Shellac &amp; Vinyl/</code>. It holds the list and a
-        report of numbers for each recording, never any sound.</p></div>
+      <div><p>On the Mac, choose <strong>Tools → Show Logs in Finder</strong> and send me the folder it opens. On Linux, send
+      <code>~/.local/share/Shellac &amp; Vinyl/</code>. It holds the list and some numbers for each recording, never any sound.</p></div>
     </details>
   </div>
 
@@ -706,20 +647,15 @@
 <section id="purchases">
   <p class="kicker">Purchases</p>
   <h2>On the Mac: 300 recordings free, then one purchase</h2>
-  <p class="intro">This applies to the Mac version. The Linux version is free of charge.</p>
+  <p class="intro">The Linux version is free.</p>
   <div class="price">
-    <div><p class="big">300 recordings free</p><p>Your first 300 recordings are free, with everything working; one left as
-      it is costs none. The line at the bottom of the window says how many are left. The count is checked when a
-      recording starts, never in the middle of one.</p></div>
-    <div><p class="big">One purchase</p><p>After them, one purchase unlocks Shellac &amp; Vinyl permanently: one per
-      Apple ID, for all your Macs. No subscription.</p></div>
-    <div><p class="big">A new Mac</p><p>With the same Apple ID it is usually unlocked by itself. If not, click the
-      free recordings line at the bottom of the window and choose <em>Restore Purchases</em>. Payments and refunds are
-      handled by Apple's App Store.</p></div>
+    <div><p class="big">300 recordings free</p><p>Everything works. A recording left as it is does not count. The line at the bottom of the window says how many are left.</p></div>
+    <div><p class="big">One purchase</p><p>Then one purchase unlocks the app for good, on all your Macs. No subscription.</p></div>
+    <div><p class="big">A new Mac</p><p>With the same Apple ID it is usually unlocked by itself. If not, click the line about free recordings at the bottom of the window and choose
+      <em>Restore Purchases</em>. Apple handles payments and refunds.</p></div>
   </div>
-  <p class="road-note"><b>The beta:</b> the Mac version is in public beta. Install Apple's free TestFlight app on
-    your Mac and open <a href="https://testflight.apple.com/join/UYAvPVcg">the beta's link</a>. The first 300 recordings are free in the beta as they will
-    be in the store, and a purchase made in a beta is not charged.</p>
+  <p class="road-note"><b>The beta:</b> the Mac version is in public beta, and you pay nothing. Install Apple's free TestFlight app on your Mac and open
+    <a href="https://testflight.apple.com/join/UYAvPVcg">the beta's link</a>.</p>
 </section>
 
 <div class="closing" id="contact">
