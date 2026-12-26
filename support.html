@@ -449,14 +449,15 @@
     <h3>Hearing before and after</h3>
     <p>Press the <strong>play key</strong> on a restored row. A bar opens under it: <strong>Before</strong> is the original,
       <strong>After</strong> the restored copy, <strong>Leveled</strong> the leveled copy if you have one, and <strong>Removed</strong> what was taken out.
-      The place in the music stays when you switch. Click the line to hear another place. Space pauses, Esc stops.</p>
+      The place in the music stays when you switch. Click the recording's shape to hear another place. Space pauses, Esc stops.</p>
     <p>If you hear music in Removed, press <strong>−</strong> to take out less. If you hear clicks and hiss in After, press <strong>+</strong> to take
       out more. The recording is restored again, and the new copy replaces the old one.</p>
-    <p>On the Mac, from version 1.0.4, you hear the change on 30 seconds first. <strong>Use It</strong> restores the whole recording that way,
+    <p>While you listen, you hear the change on a short piece first (30 seconds on the Mac, 10 on Linux). <strong>Use It</strong> restores the whole recording that way,
       <strong>Drop</strong> forgets it.</p>
-    <p>Also on the Mac, from version 1.0.4: if you hear a click that was left, press <strong>Click Here</strong> just after it. If a little music went
+    <p>If you hear a click that was left, press <strong>Click Here</strong> just after it. If a little music went
       with a click, press <strong>Too Much Here</strong>. The app looks for the spot, mends it and plays it, and you choose whether to keep it. It does not
       always find it. Scratches longer than 0.02 seconds stay.</p>
+    <p>Both came with version 1.0.4 on the Mac and 1.7 on Linux.</p>
   </div>
   <figure class="shot">
     <img src="images/workshop-listen-restore.jpg" width="760" height="639" loading="lazy" alt="One recording playing, with Before, After, Leveled and Removed under its row, and its shape with what was taken out in red">
@@ -564,8 +565,7 @@
       Shellac &amp; Vinyl in your desktop's menu. <code>./shellac-and-vinyl</code> starts it without installing.
       <code>uninstall.sh</code>, in <code>~/.local/opt/shellac-and-vinyl</code>, removes it. Your list and settings stay in
       <code>~/.local/share/Shellac &amp; Vinyl/</code> until you delete that folder.</p></div>
-    <div class="card"><h3>What is different from the Mac</h3><p>It reads WAV, FLAC and MP3, and writes FLAC, or MP3 for an MP3. Not on Linux yet: Preview, trying a change or mending one spot while
-      you listen, Split into Tracks, other kinds of file and sample rates, the clicks' Method, and recording from a turntable.</p>
+    <div class="card"><h3>What is different from the Mac</h3><p>It reads WAV, FLAC and MP3, and writes FLAC, or MP3 for an MP3. Not on Linux yet: Preview, Split into Tracks, other kinds of file and sample rates, the clicks' Method, and recording from a turntable.</p>
       <p>To write MP3 it needs LAME (<code>libmp3lame0</code> on Debian and Ubuntu). To play it needs PulseAudio or PipeWire. The trained
       model needs about 4 GB of free memory (7 GB on Intel and AMD). With less, the classic filter is used, and the row says so.</p></div>
   </div>
